@@ -8,13 +8,14 @@ from bs4 import BeautifulSoup
 
 
 BASE_URL = "https://учитесь.рф/"
-PROGRAM_URL = urljoin(BASE_URL, "programma.php?grk=16")
+# Confirmed in the site's catalogue: grk=2 is Grade 6 Spotlight 6.
+PROGRAM_URL = urljoin(BASE_URL, "programma.php?grk=2")
 OUTPUT_FILE = Path(__file__).with_name("words_class6.json")
 EXPECTED_UNIT_MARKERS = ("who's who", "here we are", "getting around")
 
 
 def clean_text(value: str) -> str:
-    return re.sub(r"\s+", " ", value).strip()
+    return re.sub(r"\\s+", " ", value).strip()
 
 
 def get_soup(session: requests.Session, url: str) -> BeautifulSoup:
@@ -38,10 +39,10 @@ def main() -> None:
         if not units:
             raise RuntimeError(f"No unit links found at {PROGRAM_URL}")
 
-        # Guard against the old copy/paste bug: class 6 previously pointed at
-        # the same grk=8 source as class 3 and silently generated duplicate data.
         unit_titles = " | ".join(name.casefold() for name, _ in units)
-        missing_markers = [marker for marker in EXPECTED_UNIT_MARKERS if marker not in unit_titles]
+        missing_markers = [
+            marker for marker in EXPECTED_UNIT_MARKERS if marker not in unit_titles
+        ]
         if missing_markers:
             raise RuntimeError(
                 f"{PROGRAM_URL} does not look like Spotlight 6; "
