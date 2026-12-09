@@ -1,4 +1,4 @@
-name: Inspect live Spotlight 6 programme HTML
+name: Verify live Spotlight 6 source
 
 on:
   push:
@@ -9,31 +9,34 @@ permissions:
   contents: read
 
 jobs:
-  inspect-source:
+  live-source:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install inspection dependencies
+      - name: Install scraper dependencies
         run: python -m pip install requests beautifulsoup4
-      - name: Inspect vocabulary page table structure
+      - name: Fetch and inspect live Grade 6 vocabulary without changing repository data
+        shell: bash
         run: |
-          python - <<'PY'
-          import requests
-          from bs4 import BeautifulSoup
-          base = "https://xn--e1af2acdy3b.xn--p1ai/"
-          for pgk in (40, 41, 45, 50, 54, 9, 14, 19, 24, 29, 34):
-              r = requests.get(base + f"slova.php?pgk={pgk}", timeout=30, headers={"User-Agent": "Mozilla/5.0"})
-              r.encoding = "windows-1251"
-              soup = BeautifulSoup(r.text, "html.parser")
-              print("\\nPAGE", pgk, "STATUS", r.status_code, "TITLE", soup.title.get_text(" ", strip=True) if soup.title else None)
-              rows = soup.find_all("tr")
-              print("TR_COUNT", len(rows), "TD_LINE_COUNT", len(soup.select("td.line")))
-              for row in rows[:8]:
-                  cells = row.find_all("td")
-                  if cells:
-                      print("ROW", [(c.get("class"), c.get_text(" ", strip=True)) for c in cells])
+          set +e
+          python scrape_spotlight6_words.py
+          scrape_status=$?
+          if [ "$scrape_status" -eq 0 ]; then
+            python - <<'PY'
+          import json
+          from collections import Counter
+          from pathlib import Path
+          entries = json.loads(Path("words_class6.json").read_text(encoding="utf-8"))
+          print(f"TOTAL_ENTRIES={len(entries)}")
+          print("UNIT_COUNTS=" + json.dumps(Counter(item["unit"] for item in entries), ensure_ascii=False))
+          print("SAMPLE_ENTRIES=" + json.dumps(entries[:20], ensure_ascii=False))
           PY
+          fi
+          git checkout -- words_class6.json
+          exit "$scrape_status"
