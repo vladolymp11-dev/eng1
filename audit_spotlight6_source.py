@@ -5,10 +5,10 @@ This is a diagnostic only: it never rewrites vocabulary or media files.
 """
 from __future__ import annotations
 
+import argparse
 import json
 import re
 import sys
-import argparse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -35,31 +35,44 @@ def load(path: Path):
 
 def terms(rows) -> set[str]:
     return {
-        re.sub(r"\\s+", " ", str(row.get("word", "")).strip()).casefold()
+        re.sub(r"\s+", " ", str(row.get("word", "")).strip()).casefold()
         for row in rows
         if isinstance(row, dict) and row.get("word")
     }
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)\n    parser.add_argument("--strict", action="store_true", help="Return a failing exit code when a critical mismatch is detected")\n    args = parser.parse_args()\n    class3 = load(ROOT / "words_class3.json")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--strict",
+        action="store_true",
+        help="Return a failing exit code when a critical mismatch is detected",
+    )
+    args = parser.parse_args()
+
+    class3 = load(ROOT / "words_class3.json")
     class6 = load(ROOT / "words_class6.json")
-    words3, words6 = terms(class3), terms(class6)
+    words6 = terms(class6)
     errors: list[str] = []
     warnings: list[str] = []
 
     if class3 == class6:
-        errors.append("words_class6.json is byte-structure-equivalent JSON data to words_class3.json")
+        errors.append(
+            "words_class6.json is structurally identical to words_class3.json"
+        )
 
-    if len(class6) < 150:
-        errors.append(f"class 6 has only {len(class6)} distinct terms; unexpectedly small for the 10-module course")
+    if len(words6) < 150:
+        errors.append(
+            f"class 6 has only {len(words6)} distinct terms; unexpectedly small "
+            "for the 10-module course"
+        )
 
     for module, expected in ANCHORS.items():
         found = sorted(expected & words6)
         missing = sorted(expected - words6)
-        print(f"{module}: {len(found)}/{len(expected)} anchors present")
-        if len(found) == 0:
-            errors.append(f"{module}: none of its representative vocabulary anchors are present")
+        print(f"{module}: {len(found)}/{len(expected)} representative anchors present")
+        if not found:
+            errors.append(f"{module}: none of its representative anchors are present")
         elif missing:
             warnings.append(f"{module}: missing anchors: {', '.join(missing)}")
 
