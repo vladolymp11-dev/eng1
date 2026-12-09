@@ -40,6 +40,7 @@ jobs:
       - name: Fetch and inspect live Grade 6 vocabulary
         run: |
           python scrape_spotlight6_words.py --output /tmp/words_class6_source_candidate.json
+          python audit_spotlight6_candidate.py /tmp/words_class6_source_candidate.json
           python - <<'PY'
           import json
           from collections import Counter, defaultdict
