@@ -31,7 +31,9 @@ jobs:
           entries = json.loads(Path("/tmp/words_class6_source_candidate.json").read_text(encoding="utf-8"))
           print(f"TOTAL_ENTRIES={len(entries)}")
           print("UNIQUE_WORDS_CASEFOLDED=" + str(len({item["word"].casefold() for item in entries})))
-          print("EMPTY_FIELDS=" + str(sum(not item[k] for item in entries for k in ("word", "transcription", "translation"))))
+          incomplete = [item for item in entries if any(not item[k] for k in ("word", "transcription", "translation"))]
+          print("INCOMPLETE_COUNT=" + str(len(incomplete)))
+          print("INCOMPLETE_SAMPLE=" + json.dumps(incomplete[:40], ensure_ascii=False))
           print("UNIT_COUNTS=" + json.dumps(Counter(item["unit"] for item in entries), ensure_ascii=False))
           print("SAMPLE_ENTRIES=" + json.dumps(entries[:20], ensure_ascii=False))
           PY
