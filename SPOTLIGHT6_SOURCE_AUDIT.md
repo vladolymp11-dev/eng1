@@ -1,6 +1,12 @@
 # Spotlight 6 source reconciliation
 
-## Confirmed course structure
+## Confirmed source and course structure
+
+The site's catalogue identifies **6 класс, Английский в фокусе, Spotlight 6**. The user has confirmed that its programme page is:
+
+- https://xn--e1af2acdy3b.xn--p1ai/programma.php?grk=2
+
+Therefore the correct programme parameter for Grade 6 is **grk=2**. Do not infer the grade from the numeric parameter: the user has independently confirmed that grk=8 is Grade 3. The Spotlight 6 scraper must use grk=2.
 
 The 2023, 14th revised edition of *Spotlight Student's Book 6* (Vaulina, Dooley, Podolyako, Evans; ISBN 978-5-09-102409-8) contains ten modules:
 
@@ -23,18 +29,19 @@ The source book's contents list the Word List as a separate section (WL1–WL10 
 
 The current `words_class6.json` is an exact duplicate of `words_class3.json`. Its sample unit labels and terms (for example, *Starter Unit*, *School again!*, *School subjects*, *Toys for little Betsy!*) do not match the Grade 6 module structure above. It must not be used as a trusted class 6 vocabulary source.
 
-The earlier scraper correction to `grk=16` fixes the known copy/paste target error, but the upstream `учитесь.рф` program endpoint could not be independently retrieved during this audit. Therefore the scraper's output has not been treated as verified data.
+An earlier scraper change pointed at `grk=16`; that was an unverified assumption and is incorrect. The scraper now points at the user-confirmed `grk=2` programme. Its module-title guard is retained to prevent silently scraping an unrelated course.
 
-## Safe next step
+## Safe next steps
 
-1. Obtain a machine-readable export or authorized source list for the correct 6th-grade course.
-2. Confirm that it covers the ten modules above and compare its words, transcription, and translations.
-3. Review the differences before replacing `words_class6.json`.
-4. Only then regenerate class 6 media attribution and real-photo candidates.
+1. Run the scraper against the confirmed `grk=2` endpoint and verify that it returns the ten expected Spotlight 6 modules.
+2. Check the word list, transcriptions, and translations for completeness and obvious parsing errors.
+3. Compare the scraped data with the published course structure and review the differences before replacing `words_class6.json`.
+4. Only after the vocabulary is verified, regenerate class 6 media attribution and real-photo candidates. Do not refresh class 6 images from the known-incorrect vocabulary.
 
 Run `python audit_spotlight6_source.py` to check for the known duplicate and representative curriculum anchors. This diagnostic never changes files. A clean diagnostic is a necessary sanity check, not proof that every translation or transcription is correct.
 
 ## Reference notes
 
-- The course structure and edition metadata are visible in the 2023 Student's Book contents.
-- A publicly indexed scan of the same book exposes the Word List section; it is useful for cross-checking module coverage, but the repository should use an authorized source export rather than copying the book wholesale.
+- The site's catalogue lists Spotlight 6 under Grade 6: https://xn--e1af2acdy3b.xn--p1ai/katalog.php
+- The programme URL above was supplied and confirmed by the user.
+- A publicly indexed scan of the 2023 Student's Book is useful for cross-checking module coverage; use an authorized source export rather than copying the book wholesale.
