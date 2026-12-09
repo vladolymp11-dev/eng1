@@ -1,0 +1,86 @@
+name: Build isolated Spotlight 6 candidate media
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: spotlight6-candidate-media
+  cancel-in-progress: false
+
+jobs:
+  candidate-media:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install media pipeline dependencies
+        run: python -m pip install requests beautifulsoup4 Pillow gTTS
+      - name: Fetch verified source vocabulary
+        run: |
+          python scrape_spotlight6_words.py --output /tmp/words_class6_source_candidate.json
+          python audit_spotlight6_candidate.py /tmp/words_class6_source_candidate.json
+      - name: Generate audio and photograph-only media in isolated directory
+        env:
+          SPOTLIGHT6_WORDS_FILE: /tmp/words_class6_source_candidate.json
+          SPOTLIGHT6_MEDIA_ROOT: /tmp/spotlight6-candidate-media/class6
+        run: |
+          mkdir -p "$SPOTLIGHT6_MEDIA_ROOT"
+          python generate_spotlight6_audio.py
+          python download_spotlight6_images.py
+      - name: Verify candidate media coverage and photo-only policy
+        env:
+          SPOTLIGHT6_WORDS_FILE: /tmp/words_class6_source_candidate.json
+          SPOTLIGHT6_MEDIA_ROOT: /tmp/spotlight6-candidate-media/class6
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          from spotlight6_common import AUDIO_DIR, IMAGES_DIR, ATTRIBUTION_FILE, image_filename, audio_filename, load_words, unique_words
+
+          entries = load_words()
+          words = unique_words(entries)
+          records = json.loads(ATTRIBUTION_FILE.read_text(encoding="utf-8"))
+          by_word = {str(item["word"]).casefold(): item for item in records}
+          queue_path = ATTRIBUTION_FILE.parent / "photo_review_queue.json"
+          queue = json.loads(queue_path.read_text(encoding="utf-8")) if queue_path.exists() else []
+          queued = {str(item["word"]).casefold() for item in queue}
+
+          missing_audio = [word for word in words if not (AUDIO_DIR / audio_filename(word)).is_file()]
+          bad_images = [
+              item for item in records
+              if item.get("method") != "wikimedia_commons_photo"
+              or not (IMAGES_DIR / str(item.get("filename", ""))).is_file()
+          ]
+          unaccounted = [
+              word for word in words
+              if word.casefold() not in by_word and word.casefold() not in queued
+          ]
+          print(f"VOCAB_ENTRIES={len(entries)}")
+          print(f"UNIQUE_WORDS={len(words)}")
+          print(f"AUDIO_FILES={len(list(AUDIO_DIR.glob('*.mp3')))}")
+          print(f"VERIFIED_PHOTOS={len(records) - len(bad_images)}")
+          print(f"PHOTO_REVIEW_QUEUE={len(queued)}")
+          print(f"MISSING_AUDIO={len(missing_audio)}")
+          print(f"NON_PHOTO_OR_MISSING_IMAGE_ATTRIBUTIONS={len(bad_images)}")
+          print(f"UNACCOUNTED_WORDS={len(unaccounted)}")
+          if missing_audio or bad_images or unaccounted:
+              raise SystemExit("Candidate media validation failed")
+          PY
+      - name: Upload isolated candidate vocabulary and media
+        uses: actions/upload-artifact@v4
+        with:
+          name: spotlight6-candidate-media
+          path: |
+            /tmp/words_class6_source_candidate.json
+            /tmp/spotlight6-candidate-media/class6/
+          if-no-files-found: error
+          retention-days: 14
