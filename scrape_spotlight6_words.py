@@ -15,7 +15,7 @@ EXPECTED_UNIT_MARKERS = ("who's who", "here we are", "getting around")
 
 
 def clean_text(value: str) -> str:
-    return re.sub(r"\\s+", " ", value).strip()
+    return re.sub(r"\s+", " ", value).strip()
 
 
 def get_soup(session: requests.Session, url: str) -> BeautifulSoup:
