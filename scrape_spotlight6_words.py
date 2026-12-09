@@ -2,7 +2,7 @@ import argparse
 import json
 import re
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import parse_qs, urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -19,6 +19,14 @@ EXPECTED_UNIT_MARKERS = (
     "road safety",
     "holiday plans",
 )
+# Exact page sequence observed on the confirmed Grade 6 programme page.
+# Includes 50 module/reading sections and three explicitly labelled exercises.
+EXPECTED_PGK_ORDER = [
+    40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 8, 51, 52, 53,
+    54, 55, 5, 56, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+    19, 20, 21, 22, 23, 24, 25, 264, 26, 265, 27, 28, 29, 30, 31,
+    32, 33, 34, 35, 36, 37, 38,
+]
 
 
 def clean_text(value: str) -> str:
@@ -54,6 +62,16 @@ def main() -> None:
         ]
         if not units:
             raise RuntimeError(f"No unit links found at {PROGRAM_URL}")
+
+        actual_pgtk_order = [
+            int(parse_qs(urlparse(unit_url).query).get("pgk", ["-1"])[0])
+            for _, unit_url in units
+        ]
+        if actual_pgtk_order != EXPECTED_PGK_ORDER:
+            raise RuntimeError(
+                "Spotlight 6 source link structure changed; "
+                f"expected pgk sequence {EXPECTED_PGK_ORDER}, got {actual_pgtk_order}"
+            )
 
         unit_titles = " | ".join(name.casefold() for name, _ in units)
         missing_markers = [
