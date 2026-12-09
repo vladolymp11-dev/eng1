@@ -29,3 +29,5 @@ jobs:
         run: python -m compileall -q .
       - name: Validate vocabulary and media references
         run: python validate_repository.py
+      - name: Report Spotlight 6 source mismatch (non-blocking until source data is repaired)
+        run: python audit_spotlight6_source.py
