@@ -1,0 +1,68 @@
+name: Verify live Spotlight 6 source
+
+on:
+  push:
+    branches: [ "fix/spotlight6-source-grk-2" ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  live-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install scraper dependencies
+        run: python -m pip install requests beautifulsoup4
+      - name: Inspect source page links
+        run: |
+          python - <<'PY'
+          import requests
+          from bs4 import BeautifulSoup
+          from urllib.parse import urljoin
+          base = "https://учитесь.рф/"
+          r = requests.get(urljoin(base, "programma.php?grk=2"), timeout=30, headers={"User-Agent":"Mozilla/5.0"})
+          r.raise_for_status()
+          r.encoding = "windows-1251"
+          soup = BeautifulSoup(r.text, "html.parser")
+          links = [(a.get_text(" ", strip=True), urljoin(base, a["href"])) for a in soup.find_all("a", href=True) if "slova.php?pgk=" in a["href"]]
+          print("SOURCE_LINK_COUNT=", len(links))
+          for i, (title, url) in enumerate(links, 1):
+              print(f"SOURCE_LINK_{i:02d}={title} | {url}")
+          PY
+      - name: Fetch and inspect live Grade 6 vocabulary
+        run: |
+          python scrape_spotlight6_words.py --output /tmp/words_class6_source_candidate.json
+          python audit_spotlight6_candidate.py /tmp/words_class6_source_candidate.json
+          python - <<'PY'
+          import json
+          from collections import Counter, defaultdict
+          from pathlib import Path
+          entries = json.loads(Path("/tmp/words_class6_source_candidate.json").read_text(encoding="utf-8"))
+          print(f"TOTAL_ENTRIES={len(entries)}")
+          print("UNIQUE_WORDS_CASEFOLDED=" + str(len({item["word"].casefold() for item in entries})))
+          incomplete = [item for item in entries if any(not item[k] for k in ("word", "transcription", "translation"))]
+          print("INCOMPLETE_COUNT=" + str(len(incomplete)))
+          print("INCOMPLETE_SAMPLE=" + json.dumps(incomplete[:40], ensure_ascii=False))
+          grouped = defaultdict(list)
+          for item in entries:
+              grouped[item["word"].casefold()].append(item)
+          duplicates = {word: rows for word, rows in grouped.items() if len(rows) > 1}
+          print("DUPLICATE_WORDS=" + str(len(duplicates)))
+          print("DUPLICATE_SAMPLE=" + json.dumps(list(duplicates.items())[:25], ensure_ascii=False))
+          print("UNIT_COUNTS=" + json.dumps(Counter(item["unit"] for item in entries), ensure_ascii=False))
+          PY
+      - name: Upload candidate vocabulary for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: spotlight6-source-candidate
+          path: /tmp/words_class6_source_candidate.json
+          if-no-files-found: error
+          retention-days: 14

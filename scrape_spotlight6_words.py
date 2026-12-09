@@ -1,16 +1,32 @@
+import argparse
 import json
 import re
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import parse_qs, urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
 
 
 BASE_URL = "https://учитесь.рф/"
-PROGRAM_URL = urljoin(BASE_URL, "programma.php?grk=16")
-OUTPUT_FILE = Path(__file__).with_name("words_class6.json")
-EXPECTED_UNIT_MARKERS = ("who's who", "here we are", "getting around")
+# Confirmed in the site's catalogue: grk=2 is Grade 6 Spotlight 6.
+PROGRAM_URL = urljoin(BASE_URL, "programma.php?grk=2")
+DEFAULT_OUTPUT = Path(__file__).with_name("words_class6_source_candidate.json")
+# These are the actual section names on the Grade 6 programme page.
+EXPECTED_UNIT_MARKERS = (
+    "family members",
+    "happy times",
+    "road safety",
+    "holiday plans",
+)
+# Exact page sequence observed on the confirmed Grade 6 programme page.
+# Includes 50 module/reading sections and three explicitly labelled exercises.
+EXPECTED_PGK_ORDER = [
+    40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 8, 51, 52, 53,
+    54, 55, 5, 56, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+    19, 20, 21, 22, 23, 24, 25, 264, 26, 265, 27, 28, 29, 30, 31,
+    32, 33, 34, 35, 36, 37, 38,
+]
 
 
 def clean_text(value: str) -> str:
@@ -25,6 +41,15 @@ def get_soup(session: requests.Session, url: str) -> BeautifulSoup:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Scrape the Spotlight 6 source vocabulary.")
+    parser.add_argument(
+        "--output",
+        type=Path,
+        default=DEFAULT_OUTPUT,
+        help="Candidate JSON output path (never overwrites words_class6.json by default).",
+    )
+    args = parser.parse_args()
+
     with requests.Session() as session:
         session.headers.update(
             {"User-Agent": "Spotlight6AnkiVocabulary/1.0 (educational use)"}
@@ -38,10 +63,20 @@ def main() -> None:
         if not units:
             raise RuntimeError(f"No unit links found at {PROGRAM_URL}")
 
-        # Guard against the old copy/paste bug: class 6 previously pointed at
-        # the same grk=8 source as class 3 and silently generated duplicate data.
+        actual_pgtk_order = [
+            int(parse_qs(urlparse(unit_url).query).get("pgk", ["-1"])[0])
+            for _, unit_url in units
+        ]
+        if actual_pgtk_order != EXPECTED_PGK_ORDER:
+            raise RuntimeError(
+                "Spotlight 6 source link structure changed; "
+                f"expected pgk sequence {EXPECTED_PGK_ORDER}, got {actual_pgtk_order}"
+            )
+
         unit_titles = " | ".join(name.casefold() for name, _ in units)
-        missing_markers = [marker for marker in EXPECTED_UNIT_MARKERS if marker not in unit_titles]
+        missing_markers = [
+            marker for marker in EXPECTED_UNIT_MARKERS if marker not in unit_titles
+        ]
         if missing_markers:
             raise RuntimeError(
                 f"{PROGRAM_URL} does not look like Spotlight 6; "
@@ -73,11 +108,12 @@ def main() -> None:
 
     if not entries:
         raise RuntimeError(f"No vocabulary entries found at {PROGRAM_URL}")
-    OUTPUT_FILE.write_text(
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    args.output.write_text(
         json.dumps(entries, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
-    print(f"Saved {len(entries)} entries to {OUTPUT_FILE.name}")
+    print(f"Saved {len(entries)} entries to {args.output}")
 
 
 if __name__ == "__main__":

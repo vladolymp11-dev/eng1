@@ -1,11 +1,14 @@
 import json
+import os
 import re
 from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parent
-WORDS_FILE = ROOT / "words_class6.json"
-MEDIA_ROOT = ROOT / "media" / "class6"
+# Optional overrides let CI build an isolated candidate without touching the
+# production vocabulary or media directories.
+WORDS_FILE = Path(os.environ.get("SPOTLIGHT6_WORDS_FILE", ROOT / "words_class6.json"))
+MEDIA_ROOT = Path(os.environ.get("SPOTLIGHT6_MEDIA_ROOT", ROOT / "media" / "class6"))
 AUDIO_DIR = MEDIA_ROOT / "audio"
 IMAGES_DIR = MEDIA_ROOT / "images"
 ATTRIBUTION_FILE = MEDIA_ROOT / "image_attribution.json"
