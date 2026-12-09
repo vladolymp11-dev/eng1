@@ -1,0 +1,71 @@
+import json
+import re
+from pathlib import Path
+from urllib.parse import urljoin
+
+import requests
+from bs4 import BeautifulSoup
+
+
+BASE_URL = "https://учитесь.рф/"
+PROGRAM_URL = urljoin(BASE_URL, "programma.php?grk=8")
+OUTPUT_FILE = Path(__file__).with_name("words_class3.json")
+
+
+def clean_text(value: str) -> str:
+    return re.sub(r"\s+", " ", value).strip()
+
+
+def get_soup(url: str) -> BeautifulSoup:
+    response = requests.get(url, timeout=30)
+    response.raise_for_status()
+    response.encoding = "windows-1251"
+    return BeautifulSoup(response.text, "html.parser")
+
+
+def main() -> None:
+    program = get_soup(PROGRAM_URL)
+    units = [
+        (clean_text(link.get_text()), urljoin(BASE_URL, link["href"]))
+        for link in program.find_all("a", href=True)
+        if "slova.php?pgk=" in link["href"]
+    ]
+    if not units:
+        raise RuntimeError(f"No unit links found at {PROGRAM_URL}")
+
+    entries = []
+    for unit_index, (unit_name, unit_url) in enumerate(units, start=1):
+        soup = get_soup(unit_url)
+        count = 0
+        for row in soup.find_all("tr"):
+            cells = row.find_all("td", class_="line", recursive=False)
+            if len(cells) != 5:
+                continue
+
+            word = clean_text(cells[1].get_text())
+            if not word:
+                continue
+
+            entries.append(
+                {
+                    "unit_index": unit_index,
+                    "unit": unit_name,
+                    "word": word,
+                    "transcription": clean_text(cells[3].get_text()),
+                    "translation": clean_text(cells[4].get_text()),
+                }
+            )
+            count += 1
+        print(f"[{unit_index:02d}/{len(units)}] {unit_name}: {count} words")
+
+    if not entries:
+        raise RuntimeError(f"No vocabulary entries found at {PROGRAM_URL}")
+    OUTPUT_FILE.write_text(
+        json.dumps(entries, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    print(f"Saved {len(entries)} entries to {OUTPUT_FILE.name}")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,52 @@
+import hashlib
+import json
+import re
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parent
+WORDS_FILE = ROOT / "words_class7.json"
+MEDIA_ROOT = ROOT / "media" / "class7"
+AUDIO_DIR = MEDIA_ROOT / "audio"
+IMAGES_DIR = MEDIA_ROOT / "images"
+ATTRIBUTION_FILE = MEDIA_ROOT / "image_attribution.json"
+OUTPUT_APKG = ROOT / "Spotlight_7_Class.apkg"
+
+
+def load_words() -> list[dict[str, object]]:
+    entries = json.loads(WORDS_FILE.read_text(encoding="utf-8"))
+    if not isinstance(entries, list):
+        raise ValueError(f"{WORDS_FILE.name} must contain a list")
+    return entries
+
+
+def word_slug(word: str) -> str:
+    slug = re.sub(r"[^a-z0-9]+", "_", word.casefold()).strip("_")
+    if not slug:
+        raise ValueError(f"Cannot create a media filename for {word!r}")
+    if re.search(r"[^a-z0-9\s]", word.casefold()):
+        digest = hashlib.sha1(word.casefold().encode("utf-8")).hexdigest()[:8]
+        slug = f"{slug}_{digest}"
+    return slug
+
+
+def unique_words(entries: list[dict[str, object]]) -> list[str]:
+    words_by_slug: dict[str, str] = {}
+    for entry in entries:
+        word = str(entry["word"]).strip()
+        slug = word_slug(word)
+        previous = words_by_slug.get(slug)
+        if previous is not None and previous.casefold() != word.casefold():
+            raise ValueError(
+                f"Media filename collision between {previous!r} and {word!r}"
+            )
+        words_by_slug.setdefault(slug, word)
+    return list(words_by_slug.values())
+
+
+def audio_filename(word: str) -> str:
+    return f"spotlight7_{word_slug(word)}.mp3"
+
+
+def image_filename(word: str) -> str:
+    return f"spotlight7_{word_slug(word)}.jpg"

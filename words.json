@@ -1,0 +1,1591 @@
+[
+  {
+    "unit_index": 1,
+    "unit": "Let`s Go!",
+    "word": "and",
+    "transcription": "ænd",
+    "translation": "и"
+  },
+  {
+    "unit_index": 1,
+    "unit": "Let`s Go!",
+    "word": "Fine, thanks!",
+    "transcription": "faın θæŋks",
+    "translation": "Спасибо, хорошо!"
+  },
+  {
+    "unit_index": 1,
+    "unit": "Let`s Go!",
+    "word": "go",
+    "transcription": "gɔu",
+    "translation": "идти, ходить"
+  },
+  {
+    "unit_index": 1,
+    "unit": "Let`s Go!",
+    "word": "goodbye",
+    "transcription": "gudbaı",
+    "translation": "до свидания"
+  },
+  {
+    "unit_index": 1,
+    "unit": "Let`s Go!",
+    "word": "hello",
+    "transcription": "hə`lou",
+    "translation": "здравствуй(те), здороваться, звать, окликать, приветствие, приветственный возглас"
+  },
+  {
+    "unit_index": 1,
+    "unit": "Let`s Go!",
+    "word": "How are you?",
+    "transcription": "hau ɑ: ju:",
+    "translation": "Как дела?; Как поживаешь?"
+  },
+  {
+    "unit_index": 1,
+    "unit": "Let`s Go!",
+    "word": "I",
+    "transcription": "aı",
+    "translation": "я"
+  },
+  {
+    "unit_index": 1,
+    "unit": "Let`s Go!",
+    "word": "Let`s",
+    "transcription": "lets",
+    "translation": "давай(те)"
+  },
+  {
+    "unit_index": 1,
+    "unit": "Let`s Go!",
+    "word": "me",
+    "transcription": "`mi:",
+    "translation": "меня, мне, мной, себя"
+  },
+  {
+    "unit_index": 1,
+    "unit": "Let`s Go!",
+    "word": "my",
+    "transcription": "maı",
+    "translation": "мой, моя, моё, мои"
+  },
+  {
+    "unit_index": 1,
+    "unit": "Let`s Go!",
+    "word": "What`s your name?",
+    "transcription": "wɔts jɔʳ: neɪm",
+    "translation": "Как тебя зовут?"
+  },
+  {
+    "unit_index": 1,
+    "unit": "Let`s Go!",
+    "word": "you",
+    "transcription": "ju:",
+    "translation": "вы, ты"
+  },
+  {
+    "unit_index": 2,
+    "unit": "Starter Module Hello!",
+    "word": "brother",
+    "transcription": "`brʌðəʳ",
+    "translation": "брат, собрат, коллега, земляк"
+  },
+  {
+    "unit_index": 2,
+    "unit": "Starter Module Hello!",
+    "word": "children",
+    "transcription": "`tʃıldrən",
+    "translation": "дети, ребята"
+  },
+  {
+    "unit_index": 2,
+    "unit": "Starter Module Hello!",
+    "word": "daddy",
+    "transcription": "`dædi",
+    "translation": "папа, папочка"
+  },
+  {
+    "unit_index": 2,
+    "unit": "Starter Module Hello!",
+    "word": "friend",
+    "transcription": "frend",
+    "translation": "друг"
+  },
+  {
+    "unit_index": 2,
+    "unit": "Starter Module Hello!",
+    "word": "grandma",
+    "transcription": "`grænma:",
+    "translation": "бабушка"
+  },
+  {
+    "unit_index": 2,
+    "unit": "Starter Module Hello!",
+    "word": "grandpa",
+    "transcription": "`grænpɑ:",
+    "translation": "дедушка"
+  },
+  {
+    "unit_index": 2,
+    "unit": "Starter Module Hello!",
+    "word": "mummy",
+    "transcription": "`mʌmi",
+    "translation": "мама, мягкая бесформенная масса, мумия, коричневая краска"
+  },
+  {
+    "unit_index": 2,
+    "unit": "Starter Module Hello!",
+    "word": "sister",
+    "transcription": "`sıstəʳ",
+    "translation": "сестра, сестренка, монахиня, девушка, родственный, сестринский, парный"
+  },
+  {
+    "unit_index": 2,
+    "unit": "Starter Module Hello!",
+    "word": "sit down",
+    "transcription": "`sıt `daun",
+    "translation": "садитесь, садиться, сидеть"
+  },
+  {
+    "unit_index": 2,
+    "unit": "Starter Module Hello!",
+    "word": "stand up",
+    "transcription": "`stænd ʌp",
+    "translation": "встань(те), вставать"
+  },
+  {
+    "unit_index": 3,
+    "unit": "My Family!",
+    "word": "blue",
+    "transcription": "`blu:",
+    "translation": "голубой"
+  },
+  {
+    "unit_index": 3,
+    "unit": "My Family!",
+    "word": "colour",
+    "transcription": "`kʌləʳ",
+    "translation": "цвет, колорит, оттенок, цветовой, цветной, окрашивать, красить"
+  },
+  {
+    "unit_index": 3,
+    "unit": "My Family!",
+    "word": "family",
+    "transcription": "`fæmılı",
+    "translation": "семья"
+  },
+  {
+    "unit_index": 3,
+    "unit": "My Family!",
+    "word": "green",
+    "transcription": "gri:n",
+    "translation": "зеленый"
+  },
+  {
+    "unit_index": 3,
+    "unit": "My Family!",
+    "word": "meet",
+    "transcription": "mi:t",
+    "translation": "встречать, познакомиться"
+  },
+  {
+    "unit_index": 3,
+    "unit": "My Family!",
+    "word": "red",
+    "transcription": "`red",
+    "translation": "красный"
+  },
+  {
+    "unit_index": 3,
+    "unit": "My Family!",
+    "word": "white",
+    "transcription": "`waıt",
+    "translation": "белый"
+  },
+  {
+    "unit_index": 3,
+    "unit": "My Family!",
+    "word": "yellow",
+    "transcription": "`jeləu",
+    "translation": "желтый"
+  },
+  {
+    "unit_index": 4,
+    "unit": "Модуль 1 Unit 1: My Home!",
+    "word": "bed",
+    "transcription": "bed",
+    "translation": "кровать, постель"
+  },
+  {
+    "unit_index": 4,
+    "unit": "Модуль 1 Unit 1: My Home!",
+    "word": "chair",
+    "transcription": "`tʃeəʳ",
+    "translation": "стул, кресло, кафедра, председатель"
+  },
+  {
+    "unit_index": 4,
+    "unit": "Модуль 1 Unit 1: My Home!",
+    "word": "home",
+    "transcription": "hɔum",
+    "translation": "дом, жилище"
+  },
+  {
+    "unit_index": 4,
+    "unit": "Модуль 1 Unit 1: My Home!",
+    "word": "house",
+    "transcription": "haus",
+    "translation": "дом; жилище; здание"
+  },
+  {
+    "unit_index": 4,
+    "unit": "Модуль 1 Unit 1: My Home!",
+    "word": "in",
+    "transcription": "ın",
+    "translation": "в"
+  },
+  {
+    "unit_index": 4,
+    "unit": "Модуль 1 Unit 1: My Home!",
+    "word": "it",
+    "transcription": "ıt",
+    "translation": "она, оно (о предметах, животных); это, он, она, оно (о неодушивленных предметах и животных)"
+  },
+  {
+    "unit_index": 4,
+    "unit": "Модуль 1 Unit 1: My Home!",
+    "word": "look at",
+    "transcription": "luk ət",
+    "translation": "смотреть на"
+  },
+  {
+    "unit_index": 4,
+    "unit": "Модуль 1 Unit 1: My Home!",
+    "word": "lovely",
+    "transcription": "`lʌvli",
+    "translation": "прекрасный, красивый, милый, чудесный, красотка, очаровательный"
+  },
+  {
+    "unit_index": 4,
+    "unit": "Модуль 1 Unit 1: My Home!",
+    "word": "nice",
+    "transcription": "naıs",
+    "translation": "хороший, милый; приятный, милый, славный, хороший"
+  },
+  {
+    "unit_index": 4,
+    "unit": "Модуль 1 Unit 1: My Home!",
+    "word": "our",
+    "transcription": "`auər",
+    "translation": "наш, наша, наше, наши, свое"
+  },
+  {
+    "unit_index": 4,
+    "unit": "Модуль 1 Unit 1: My Home!",
+    "word": "radio",
+    "transcription": "`reıdiou",
+    "translation": "радио, радиоприемник, радиовещание, радировать, передавать по радио"
+  },
+  {
+    "unit_index": 4,
+    "unit": "Модуль 1 Unit 1: My Home!",
+    "word": "see",
+    "transcription": "si:",
+    "translation": "видеть; смотреть, наблюдать"
+  },
+  {
+    "unit_index": 4,
+    "unit": "Модуль 1 Unit 1: My Home!",
+    "word": "table",
+    "transcription": "`teıbl",
+    "translation": "стол, таблица"
+  },
+  {
+    "unit_index": 4,
+    "unit": "Модуль 1 Unit 1: My Home!",
+    "word": "tree house",
+    "transcription": "`tri: haus",
+    "translation": "домик на дереве"
+  },
+  {
+    "unit_index": 4,
+    "unit": "Модуль 1 Unit 1: My Home!",
+    "word": "What`s this?",
+    "transcription": "wɔts ðɪs",
+    "translation": "Что это?"
+  },
+  {
+    "unit_index": 4,
+    "unit": "Модуль 1 Unit 1: My Home!",
+    "word": "yes",
+    "transcription": "jes",
+    "translation": "да"
+  },
+  {
+    "unit_index": 5,
+    "unit": "Модуль 1 Unit 2: Where`s Chuckles?",
+    "word": "bathroom",
+    "transcription": "`bæ:θru:m",
+    "translation": "ванная комната, ванная, туалет"
+  },
+  {
+    "unit_index": 5,
+    "unit": "Модуль 1 Unit 2: Where`s Chuckles?",
+    "word": "bedroom",
+    "transcription": "`bedru:m",
+    "translation": "спальня"
+  },
+  {
+    "unit_index": 5,
+    "unit": "Модуль 1 Unit 2: Where`s Chuckles?",
+    "word": "black",
+    "transcription": "blæk",
+    "translation": "черный"
+  },
+  {
+    "unit_index": 5,
+    "unit": "Модуль 1 Unit 2: Where`s Chuckles?",
+    "word": "brown",
+    "transcription": "`braun",
+    "translation": "коричневый"
+  },
+  {
+    "unit_index": 5,
+    "unit": "Модуль 1 Unit 2: Where`s Chuckles?",
+    "word": "garden",
+    "transcription": "`gɑ:ʳdən",
+    "translation": "сад, огород, парк, садовый, огородный, возделывать, разводить"
+  },
+  {
+    "unit_index": 5,
+    "unit": "Модуль 1 Unit 2: Where`s Chuckles?",
+    "word": "he",
+    "transcription": "hi:",
+    "translation": "он"
+  },
+  {
+    "unit_index": 5,
+    "unit": "Модуль 1 Unit 2: Where`s Chuckles?",
+    "word": "no",
+    "transcription": "nɔu",
+    "translation": "нет"
+  },
+  {
+    "unit_index": 5,
+    "unit": "Модуль 1 Unit 2: Where`s Chuckles?",
+    "word": "she",
+    "transcription": "ʃi:",
+    "translation": "она"
+  },
+  {
+    "unit_index": 5,
+    "unit": "Модуль 1 Unit 2: Where`s Chuckles?",
+    "word": "where",
+    "transcription": "wɛə",
+    "translation": "где?; куда?; откуда? б) на какой стадии? в) как?"
+  },
+  {
+    "unit_index": 5,
+    "unit": "Модуль 1 Unit 2: Where`s Chuckles?",
+    "word": "you",
+    "transcription": "ju:",
+    "translation": "вы, ты"
+  },
+  {
+    "unit_index": 6,
+    "unit": "Модуль 1 Unit 3: In the Bath!",
+    "word": "bath",
+    "transcription": "`bæ:θ",
+    "translation": "ванна, баня, купание, купальня, купать, мыть"
+  },
+  {
+    "unit_index": 6,
+    "unit": "Модуль 1 Unit 3: In the Bath!",
+    "word": "door",
+    "transcription": "`dɔ:ʳ",
+    "translation": "дверь, дверца, вход, путь, дом, дверной проем, дверной"
+  },
+  {
+    "unit_index": 6,
+    "unit": "Модуль 1 Unit 3: In the Bath!",
+    "word": "eye",
+    "transcription": "`aı",
+    "translation": "глаз, взгляд, взгляды, око, глазок, взор, наблюдать, смотреть, рассматривать"
+  },
+  {
+    "unit_index": 6,
+    "unit": "Модуль 1 Unit 3: In the Bath!",
+    "word": "living room",
+    "transcription": "`lıvıŋ `ru:m",
+    "translation": "гостиная"
+  },
+  {
+    "unit_index": 6,
+    "unit": "Модуль 1 Unit 3: In the Bath!",
+    "word": "make",
+    "transcription": "meık",
+    "translation": "делать, изготавливать, производить, заставлять, побуждать"
+  },
+  {
+    "unit_index": 6,
+    "unit": "Модуль 1 Unit 3: In the Bath!",
+    "word": "on",
+    "transcription": "ɔn",
+    "translation": "на"
+  },
+  {
+    "unit_index": 6,
+    "unit": "Модуль 1 Unit 3: In the Bath!",
+    "word": "window",
+    "transcription": "`wındou",
+    "translation": "окно"
+  },
+  {
+    "unit_index": 7,
+    "unit": "Модуль 2 Unit 4: My Birthday!",
+    "word": "birthday",
+    "transcription": "`bə:ʳθ,deı",
+    "translation": "день рождения"
+  },
+  {
+    "unit_index": 7,
+    "unit": "Модуль 2 Unit 4: My Birthday!",
+    "word": "candle",
+    "transcription": "`kændəl",
+    "translation": "свеча, свечка, газовая горелка, проверять свежесть яиц"
+  },
+  {
+    "unit_index": 7,
+    "unit": "Модуль 2 Unit 4: My Birthday!",
+    "word": "eight",
+    "transcription": "eıt",
+    "translation": "восемь"
+  },
+  {
+    "unit_index": 7,
+    "unit": "Модуль 2 Unit 4: My Birthday!",
+    "word": "five",
+    "transcription": "faıv",
+    "translation": "пять"
+  },
+  {
+    "unit_index": 7,
+    "unit": "Модуль 2 Unit 4: My Birthday!",
+    "word": "four",
+    "transcription": "fɔʳ:",
+    "translation": "четыре"
+  },
+  {
+    "unit_index": 7,
+    "unit": "Модуль 2 Unit 4: My Birthday!",
+    "word": "happy",
+    "transcription": "`hæpi",
+    "translation": "счастливый"
+  },
+  {
+    "unit_index": 7,
+    "unit": "Модуль 2 Unit 4: My Birthday!",
+    "word": "How old are you?",
+    "transcription": "hau ould ɑ:ʳ ju:",
+    "translation": "Сколько тебе лет?"
+  },
+  {
+    "unit_index": 7,
+    "unit": "Модуль 2 Unit 4: My Birthday!",
+    "word": "nine",
+    "transcription": "naın",
+    "translation": "девять"
+  },
+  {
+    "unit_index": 7,
+    "unit": "Модуль 2 Unit 4: My Birthday!",
+    "word": "one",
+    "transcription": "wʌn",
+    "translation": "один"
+  },
+  {
+    "unit_index": 7,
+    "unit": "Модуль 2 Unit 4: My Birthday!",
+    "word": "party",
+    "transcription": "`pɑ:ʳti",
+    "translation": "партия, участник, сторона, вечеринка, партийный"
+  },
+  {
+    "unit_index": 7,
+    "unit": "Модуль 2 Unit 4: My Birthday!",
+    "word": "sad",
+    "transcription": "`sæd",
+    "translation": "грустный, печальный, унылый"
+  },
+  {
+    "unit_index": 7,
+    "unit": "Модуль 2 Unit 4: My Birthday!",
+    "word": "seven",
+    "transcription": "`sevən",
+    "translation": "семь"
+  },
+  {
+    "unit_index": 7,
+    "unit": "Модуль 2 Unit 4: My Birthday!",
+    "word": "ten",
+    "transcription": "ten",
+    "translation": "десять"
+  },
+  {
+    "unit_index": 7,
+    "unit": "Модуль 2 Unit 4: My Birthday!",
+    "word": "they",
+    "transcription": "ðeı",
+    "translation": "они"
+  },
+  {
+    "unit_index": 7,
+    "unit": "Модуль 2 Unit 4: My Birthday!",
+    "word": "three",
+    "transcription": "θri:",
+    "translation": "три"
+  },
+  {
+    "unit_index": 7,
+    "unit": "Модуль 2 Unit 4: My Birthday!",
+    "word": "today",
+    "transcription": "tə`deı",
+    "translation": "сегодня, в настоящее время, в наши дни, сегодняшний день, настоящее время"
+  },
+  {
+    "unit_index": 7,
+    "unit": "Модуль 2 Unit 4: My Birthday!",
+    "word": "two",
+    "transcription": "tu:",
+    "translation": "два"
+  },
+  {
+    "unit_index": 7,
+    "unit": "Модуль 2 Unit 4: My Birthday!",
+    "word": "six",
+    "transcription": "sıks",
+    "translation": "шесть"
+  },
+  {
+    "unit_index": 8,
+    "unit": "Модуль 2 Unit 5: Yummy Chocolate!",
+    "word": "apple",
+    "transcription": "`æpəl",
+    "translation": "яблоко, яблоня, чепуха, лесть, яблочный"
+  },
+  {
+    "unit_index": 8,
+    "unit": "Модуль 2 Unit 5: Yummy Chocolate!",
+    "word": "banana",
+    "transcription": "bə`nɑnə",
+    "translation": "банан, банановый"
+  },
+  {
+    "unit_index": 8,
+    "unit": "Модуль 2 Unit 5: Yummy Chocolate!",
+    "word": "biscuit",
+    "transcription": "ˈbɪskɪt",
+    "translation": "печенье, сухое печенье, булочка"
+  },
+  {
+    "unit_index": 8,
+    "unit": "Модуль 2 Unit 5: Yummy Chocolate!",
+    "word": "burger",
+    "transcription": "`bəʳ:gəʳ",
+    "translation": "гамбургер, бутерброд, булочка, разрезанная вдоль"
+  },
+  {
+    "unit_index": 8,
+    "unit": "Модуль 2 Unit 5: Yummy Chocolate!",
+    "word": "chips",
+    "transcription": "`tʃıps",
+    "translation": "чипсы, жареный картофель"
+  },
+  {
+    "unit_index": 8,
+    "unit": "Модуль 2 Unit 5: Yummy Chocolate!",
+    "word": "chocolate",
+    "transcription": "`tʃɔkəlıt",
+    "translation": "шоколад"
+  },
+  {
+    "unit_index": 8,
+    "unit": "Модуль 2 Unit 5: Yummy Chocolate!",
+    "word": "give",
+    "transcription": "`gıv",
+    "translation": "давать, придать, отдавать, предоставлять, податливость, эластичность"
+  },
+  {
+    "unit_index": 8,
+    "unit": "Модуль 2 Unit 5: Yummy Chocolate!",
+    "word": "please",
+    "transcription": "`pli:z",
+    "translation": "пожалуйста; пожалуйста"
+  },
+  {
+    "unit_index": 8,
+    "unit": "Модуль 2 Unit 5: Yummy Chocolate!",
+    "word": "sandwich",
+    "transcription": "`sænwıdʒ",
+    "translation": "бутерброд, сандвич, многослойный, помещать посередине"
+  },
+  {
+    "unit_index": 8,
+    "unit": "Модуль 2 Unit 5: Yummy Chocolate!",
+    "word": "Thank you!",
+    "transcription": "`θæŋk ju:",
+    "translation": "Спасибо!"
+  },
+  {
+    "unit_index": 8,
+    "unit": "Модуль 2 Unit 5: Yummy Chocolate!",
+    "word": "too",
+    "transcription": "`tu:",
+    "translation": "тоже, слишком, также, очень, чересчур, к тому же, кроме того, действительно"
+  },
+  {
+    "unit_index": 8,
+    "unit": "Модуль 2 Unit 5: Yummy Chocolate!",
+    "word": "What`s your favourite food?",
+    "transcription": "wɔts jɔr: `feıvərıt fu:d",
+    "translation": "Какая у тебя любимая еда?"
+  },
+  {
+    "unit_index": 8,
+    "unit": "Модуль 2 Unit 5: Yummy Chocolate!",
+    "word": "yummy",
+    "transcription": "`jʌmi",
+    "translation": "вкусный, аппетитный"
+  },
+  {
+    "unit_index": 9,
+    "unit": "Модуль 2 Unit 6: My Favourite Food!",
+    "word": "eat",
+    "transcription": "i:t",
+    "translation": "есть; кушать"
+  },
+  {
+    "unit_index": 9,
+    "unit": "Модуль 2 Unit 6: My Favourite Food!",
+    "word": "ice cream",
+    "transcription": "ais kri:m",
+    "translation": "мороженое"
+  },
+  {
+    "unit_index": 9,
+    "unit": "Модуль 2 Unit 6: My Favourite Food!",
+    "word": "milk",
+    "transcription": "mılk",
+    "translation": "молоко"
+  },
+  {
+    "unit_index": 9,
+    "unit": "Модуль 2 Unit 6: My Favourite Food!",
+    "word": "orange juice",
+    "transcription": "`ɔ:rındʒ dʒu:s",
+    "translation": "апельсиновый сок"
+  },
+  {
+    "unit_index": 9,
+    "unit": "Модуль 2 Unit 6: My Favourite Food!",
+    "word": "pizza",
+    "transcription": "`pi:tsə",
+    "translation": "пицца"
+  },
+  {
+    "unit_index": 10,
+    "unit": "Модуль 3 Unit 7: My Animals!",
+    "word": "animal",
+    "transcription": "`ænıməl",
+    "translation": "животное, зверь"
+  },
+  {
+    "unit_index": 10,
+    "unit": "Модуль 3 Unit 7: My Animals!",
+    "word": "bird",
+    "transcription": "`bə:ʳd",
+    "translation": "птица, пташка, парень, человек, бабенка, тюрьма"
+  },
+  {
+    "unit_index": 10,
+    "unit": "Модуль 3 Unit 7: My Animals!",
+    "word": "chimp",
+    "transcription": "`tʃımp",
+    "translation": "шимпанзе"
+  },
+  {
+    "unit_index": 10,
+    "unit": "Модуль 3 Unit 7: My Animals!",
+    "word": "dance",
+    "transcription": "dɑ:ns",
+    "translation": "танец, плясать, танцевать"
+  },
+  {
+    "unit_index": 10,
+    "unit": "Модуль 3 Unit 7: My Animals!",
+    "word": "fish",
+    "transcription": "fıʃ",
+    "translation": "рыба"
+  },
+  {
+    "unit_index": 10,
+    "unit": "Модуль 3 Unit 7: My Animals!",
+    "word": "frog",
+    "transcription": "`frɑ:g",
+    "translation": "лягушка, стрелка, крестовина, лягушатник, крючок, воздушная стрелка, аксельбант"
+  },
+  {
+    "unit_index": 10,
+    "unit": "Модуль 3 Unit 7: My Animals!",
+    "word": "horse",
+    "transcription": "`hɔ:rs",
+    "translation": "лошадь, конь"
+  },
+  {
+    "unit_index": 10,
+    "unit": "Модуль 3 Unit 7: My Animals!",
+    "word": "jump",
+    "transcription": "`dʒʌmp",
+    "translation": "прыгать, переходить, вскочить, прыжок, скачок, переход, резкий переход"
+  },
+  {
+    "unit_index": 10,
+    "unit": "Модуль 3 Unit 7: My Animals!",
+    "word": "run",
+    "transcription": "`rʌn",
+    "translation": "бегать, бежать, бег, управлять, вести дела"
+  },
+  {
+    "unit_index": 10,
+    "unit": "Модуль 3 Unit 7: My Animals!",
+    "word": "sing",
+    "transcription": "sıŋ",
+    "translation": "петь"
+  },
+  {
+    "unit_index": 10,
+    "unit": "Модуль 3 Unit 7: My Animals!",
+    "word": "swim",
+    "transcription": "swım",
+    "translation": "плавать, плыть"
+  },
+  {
+    "unit_index": 11,
+    "unit": "Модуль 3 Unit 8: I Can Jump!",
+    "word": "boy",
+    "transcription": "bɔı",
+    "translation": "мальчик, парень, сын, бой, молодой человек, юнга, хлопец"
+  },
+  {
+    "unit_index": 11,
+    "unit": "Модуль 3 Unit 8: I Can Jump!",
+    "word": "can",
+    "transcription": "kæn",
+    "translation": "мочь, уметь, консервная банка"
+  },
+  {
+    "unit_index": 11,
+    "unit": "Модуль 3 Unit 8: I Can Jump!",
+    "word": "climb",
+    "transcription": "klaım",
+    "translation": "подниматься, взбираться, карабкаться, восхождение, подъем"
+  },
+  {
+    "unit_index": 11,
+    "unit": "Модуль 3 Unit 8: I Can Jump!",
+    "word": "fly",
+    "transcription": "flaı",
+    "translation": "летать, муха"
+  },
+  {
+    "unit_index": 11,
+    "unit": "Модуль 3 Unit 8: I Can Jump!",
+    "word": "girl",
+    "transcription": "`gə:ʳl",
+    "translation": "девушка, девочка, молодая женщина, невеста, служанка, возлюбленная, хористка"
+  },
+  {
+    "unit_index": 12,
+    "unit": "Модуль 3 Unit 9: At the Circus!",
+    "word": "circus",
+    "transcription": "`sə:rkəs",
+    "translation": "цирк, амфитеатр, круглая площадь, горный амфитеатр, занимательное зрелище"
+  },
+  {
+    "unit_index": 12,
+    "unit": "Модуль 3 Unit 9: At the Circus!",
+    "word": "clown",
+    "transcription": "`klaun",
+    "translation": "клоун"
+  },
+  {
+    "unit_index": 12,
+    "unit": "Модуль 3 Unit 9: At the Circus!",
+    "word": "funny",
+    "transcription": "`fʌnı",
+    "translation": "смешной, забавный"
+  },
+  {
+    "unit_index": 12,
+    "unit": "Модуль 3 Unit 9: At the Circus!",
+    "word": "magician",
+    "transcription": "mə`dʒıʃən",
+    "translation": "фокусник; маг, волшебник, фокусник, чародей, заклинатель"
+  },
+  {
+    "unit_index": 12,
+    "unit": "Модуль 3 Unit 9: At the Circus!",
+    "word": "swing",
+    "transcription": "`swıŋ",
+    "translation": "качаться; колебание, мах, свинг, качаться, размахивать"
+  },
+  {
+    "unit_index": 13,
+    "unit": "Модуль 4 Unit 10: My Toys!",
+    "word": "ballerina",
+    "transcription": "bælə`ri:nə",
+    "translation": "балерина"
+  },
+  {
+    "unit_index": 13,
+    "unit": "Модуль 4 Unit 10: My Toys!",
+    "word": "doll",
+    "transcription": "dɔl",
+    "translation": "кукла, куколка, наряжать, наряжаться"
+  },
+  {
+    "unit_index": 13,
+    "unit": "Модуль 4 Unit 10: My Toys!",
+    "word": "have fun",
+    "transcription": "hæv `fʌn",
+    "translation": "веселиться"
+  },
+  {
+    "unit_index": 13,
+    "unit": "Модуль 4 Unit 10: My Toys!",
+    "word": "his",
+    "transcription": "hız",
+    "translation": "его"
+  },
+  {
+    "unit_index": 13,
+    "unit": "Модуль 4 Unit 10: My Toys!",
+    "word": "shelf",
+    "transcription": "`ʃelf",
+    "translation": "полка, шельф, отмель"
+  },
+  {
+    "unit_index": 13,
+    "unit": "Модуль 4 Unit 10: My Toys!",
+    "word": "teddy bear",
+    "transcription": "tedı beəʳ",
+    "translation": "плюшевый медведь (игрушка)"
+  },
+  {
+    "unit_index": 13,
+    "unit": "Модуль 4 Unit 10: My Toys!",
+    "word": "toy",
+    "transcription": "tɔı",
+    "translation": "игрушка, забава, пустяк, игрушечный, кукольный, играть, забавляться"
+  },
+  {
+    "unit_index": 13,
+    "unit": "Модуль 4 Unit 10: My Toys!",
+    "word": "toy box",
+    "transcription": "tɔı bɔks",
+    "translation": "коробка для игрушек"
+  },
+  {
+    "unit_index": 13,
+    "unit": "Модуль 4 Unit 10: My Toys!",
+    "word": "toy soldier",
+    "transcription": "tɔı `souldʒər",
+    "translation": "игрушечный солдат"
+  },
+  {
+    "unit_index": 13,
+    "unit": "Модуль 4 Unit 10: My Toys!",
+    "word": "under",
+    "transcription": "`ʌndə",
+    "translation": "под, ниже"
+  },
+  {
+    "unit_index": 14,
+    "unit": "Модуль 4 Unit 11: She`s got blue eyes!",
+    "word": "eye",
+    "transcription": "`aı",
+    "translation": "глаз, взгляд, взгляды, око, глазок, взор, наблюдать, смотреть, рассматривать"
+  },
+  {
+    "unit_index": 14,
+    "unit": "Модуль 4 Unit 11: She`s got blue eyes!",
+    "word": "clever",
+    "transcription": "`klevəʳ",
+    "translation": "умный, сообразительный, хитрый, способный, талантливый"
+  },
+  {
+    "unit_index": 14,
+    "unit": "Модуль 4 Unit 11: She`s got blue eyes!",
+    "word": "dark hair",
+    "transcription": "`dɑ:rk `heər",
+    "translation": "темные волосы"
+  },
+  {
+    "unit_index": 14,
+    "unit": "Модуль 4 Unit 11: She`s got blue eyes!",
+    "word": "ear",
+    "transcription": "ıəʳ",
+    "translation": "ухо"
+  },
+  {
+    "unit_index": 14,
+    "unit": "Модуль 4 Unit 11: She`s got blue eyes!",
+    "word": "nose",
+    "transcription": "nəuz",
+    "translation": "нос, носик, аромат, обоняние, носовой, головной, совать нос, нюхать, чуять"
+  },
+  {
+    "unit_index": 14,
+    "unit": "Модуль 4 Unit 11: She`s got blue eyes!",
+    "word": "wonderful",
+    "transcription": "`wʌndərful",
+    "translation": "замечательный, чудесный, удивительный, чудный"
+  },
+  {
+    "unit_index": 15,
+    "unit": "Модуль 4 Unit 12: Teddy`s Wonderful!",
+    "word": "ball",
+    "transcription": "`bɔ:l",
+    "translation": "мяч, шар, бал, шарик, удар, шаровой, свивать, свиваться"
+  },
+  {
+    "unit_index": 15,
+    "unit": "Модуль 4 Unit 12: Teddy`s Wonderful!",
+    "word": "fair hair",
+    "transcription": "`feər `heər",
+    "translation": "светлые волосы"
+  },
+  {
+    "unit_index": 15,
+    "unit": "Модуль 4 Unit 12: Teddy`s Wonderful!",
+    "word": "jack-in-the-box",
+    "transcription": "`dʒæk ın ðə bɔks",
+    "translation": "попрыгунчик, винтовой домкрат, мошенник"
+  },
+  {
+    "unit_index": 15,
+    "unit": "Модуль 4 Unit 12: Teddy`s Wonderful!",
+    "word": "puppet",
+    "transcription": "`pʌpıt",
+    "translation": "кукла (одевающаяся на руку), кукольный, марионетка, марионеточный"
+  },
+  {
+    "unit_index": 16,
+    "unit": "Модуль 5 Unit 13: My Holidays!",
+    "word": "boat",
+    "transcription": "bout",
+    "translation": "лодка"
+  },
+  {
+    "unit_index": 16,
+    "unit": "Модуль 5 Unit 13: My Holidays!",
+    "word": "coat",
+    "transcription": "kout",
+    "translation": "пиджак, куртка, пальто"
+  },
+  {
+    "unit_index": 16,
+    "unit": "Модуль 5 Unit 13: My Holidays!",
+    "word": "hat",
+    "transcription": "hæt",
+    "translation": "шляпа"
+  },
+  {
+    "unit_index": 16,
+    "unit": "Модуль 5 Unit 13: My Holidays!",
+    "word": "holiday",
+    "transcription": "`hɔlıdeı",
+    "translation": "праздник, день отдыха"
+  },
+  {
+    "unit_index": 16,
+    "unit": "Модуль 5 Unit 13: My Holidays!",
+    "word": "It`s hot!",
+    "transcription": "`ıts hɔt",
+    "translation": "жарко!"
+  },
+  {
+    "unit_index": 16,
+    "unit": "Модуль 5 Unit 13: My Holidays!",
+    "word": "It`s raining!",
+    "transcription": "`ıts reɪnıŋ",
+    "translation": "идёт дождь!"
+  },
+  {
+    "unit_index": 16,
+    "unit": "Модуль 5 Unit 13: My Holidays!",
+    "word": "It`s sunny!",
+    "transcription": "`ıts `sʌni",
+    "translation": "солнечно!"
+  },
+  {
+    "unit_index": 16,
+    "unit": "Модуль 5 Unit 13: My Holidays!",
+    "word": "jacket",
+    "transcription": "`dʒækıt",
+    "translation": "куртка, жакет"
+  },
+  {
+    "unit_index": 16,
+    "unit": "Модуль 5 Unit 13: My Holidays!",
+    "word": "play",
+    "transcription": "pleı",
+    "translation": "играть, игра, развлечение, забава"
+  },
+  {
+    "unit_index": 16,
+    "unit": "Модуль 5 Unit 13: My Holidays!",
+    "word": "put on",
+    "transcription": "`put ɔn",
+    "translation": "надевать, набирать (вес)"
+  },
+  {
+    "unit_index": 16,
+    "unit": "Модуль 5 Unit 13: My Holidays!",
+    "word": "shorts",
+    "transcription": "ʃɔ:ʳts",
+    "translation": "шорты"
+  },
+  {
+    "unit_index": 16,
+    "unit": "Модуль 5 Unit 13: My Holidays!",
+    "word": "summer",
+    "transcription": "`sʌməʳ",
+    "translation": "лето"
+  },
+  {
+    "unit_index": 16,
+    "unit": "Модуль 5 Unit 13: My Holidays!",
+    "word": "take off",
+    "transcription": "`teık `ɔf",
+    "translation": "взлетать, снимать (одежду), убирать"
+  },
+  {
+    "unit_index": 16,
+    "unit": "Модуль 5 Unit 13: My Holidays!",
+    "word": "wear",
+    "transcription": "`weəʳ",
+    "translation": "носить, износ, одежда, ношение, изнашивание, платье, носиться, одевать, изнашиваться"
+  },
+  {
+    "unit_index": 16,
+    "unit": "Модуль 5 Unit 13: My Holidays!",
+    "word": "What`s the weather like?",
+    "transcription": "wɔts ðə: `weðə laık",
+    "translation": "Какая сейчас погода?"
+  },
+  {
+    "unit_index": 17,
+    "unit": "Модуль 5 Unit 14: It`s Windy!",
+    "word": "island",
+    "transcription": "`aılənd",
+    "translation": "остров"
+  },
+  {
+    "unit_index": 17,
+    "unit": "Модуль 5 Unit 14: It`s Windy!",
+    "word": "It`s cold!",
+    "transcription": "`ıts kould",
+    "translation": "Холодно!"
+  },
+  {
+    "unit_index": 17,
+    "unit": "Модуль 5 Unit 14: It`s Windy!",
+    "word": "it`s windy!",
+    "transcription": "`ıts `windi",
+    "translation": "ветрено!"
+  },
+  {
+    "unit_index": 17,
+    "unit": "Модуль 5 Unit 14: It`s Windy!",
+    "word": "jeans",
+    "transcription": "dʒi:nz",
+    "translation": "джинсы"
+  },
+  {
+    "unit_index": 17,
+    "unit": "Модуль 5 Unit 14: It`s Windy!",
+    "word": "magic",
+    "transcription": "`mædʒık",
+    "translation": "волшебный, волшебство, магия"
+  },
+  {
+    "unit_index": 17,
+    "unit": "Модуль 5 Unit 14: It`s Windy!",
+    "word": "shoes",
+    "transcription": "ʃu:z",
+    "translation": "ботинки"
+  },
+  {
+    "unit_index": 17,
+    "unit": "Модуль 5 Unit 14: It`s Windy!",
+    "word": "skirt",
+    "transcription": "skə:ʳt",
+    "translation": "юбка"
+  },
+  {
+    "unit_index": 17,
+    "unit": "Модуль 5 Unit 14: It`s Windy!",
+    "word": "socks",
+    "transcription": "sɔks",
+    "translation": "носки"
+  },
+  {
+    "unit_index": 17,
+    "unit": "Модуль 5 Unit 14: It`s Windy!",
+    "word": "T-shirt",
+    "transcription": "`ti:ʃə:ʳt",
+    "translation": "футболка, тениска"
+  },
+  {
+    "unit_index": 18,
+    "unit": "Модуль 5 Unit 15: A Magic Island!",
+    "word": "autumn",
+    "transcription": "`ɔ:təm",
+    "translation": "осень"
+  },
+  {
+    "unit_index": 18,
+    "unit": "Модуль 5 Unit 15: A Magic Island!",
+    "word": "English",
+    "transcription": "`ıŋglıʃ",
+    "translation": "английский, английский язык"
+  },
+  {
+    "unit_index": 18,
+    "unit": "Модуль 5 Unit 15: A Magic Island!",
+    "word": "flower",
+    "transcription": "`flauəʳ",
+    "translation": "цветок, цвет, цветение, расцвет, цвести, быть в расцвете"
+  },
+  {
+    "unit_index": 18,
+    "unit": "Модуль 5 Unit 15: A Magic Island!",
+    "word": "music",
+    "transcription": "`mju:zık",
+    "translation": "музыка, ноты, музыкальное произведение, оркестр, хор"
+  },
+  {
+    "unit_index": 18,
+    "unit": "Модуль 5 Unit 15: A Magic Island!",
+    "word": "sea",
+    "transcription": "`si:",
+    "translation": "море, морской"
+  },
+  {
+    "unit_index": 18,
+    "unit": "Модуль 5 Unit 15: A Magic Island!",
+    "word": "spring",
+    "transcription": "sprıŋ",
+    "translation": "весна"
+  },
+  {
+    "unit_index": 18,
+    "unit": "Модуль 5 Unit 15: A Magic Island!",
+    "word": "summer",
+    "transcription": "`sʌməʳ",
+    "translation": "лето"
+  },
+  {
+    "unit_index": 18,
+    "unit": "Модуль 5 Unit 15: A Magic Island!",
+    "word": "sun",
+    "transcription": "sʌn",
+    "translation": "солнце"
+  },
+  {
+    "unit_index": 18,
+    "unit": "Модуль 5 Unit 15: A Magic Island!",
+    "word": "us",
+    "transcription": "əs",
+    "translation": "нас, нам, нами"
+  },
+  {
+    "unit_index": 18,
+    "unit": "Модуль 5 Unit 15: A Magic Island!",
+    "word": "winter",
+    "transcription": "`wıntəʳ",
+    "translation": "зима"
+  },
+  {
+    "unit_index": 19,
+    "unit": "The Town Mouse & The Country Mouse",
+    "word": "bread",
+    "transcription": "bred",
+    "translation": "хлеб"
+  },
+  {
+    "unit_index": 19,
+    "unit": "The Town Mouse & The Country Mouse",
+    "word": "country",
+    "transcription": "`kʌntri",
+    "translation": "сельская местность; страна, сельская местность, отечество, родина, загородный, деревенский, сельский"
+  },
+  {
+    "unit_index": 19,
+    "unit": "The Town Mouse & The Country Mouse",
+    "word": "help",
+    "transcription": "`help",
+    "translation": "помогать; помощь, помощник, подсказка, подмога, помогать, способствовать"
+  },
+  {
+    "unit_index": 19,
+    "unit": "The Town Mouse & The Country Mouse",
+    "word": "like",
+    "transcription": "laık",
+    "translation": "любить, нравиться; нравиться, аналогичный, подобный, похожий"
+  },
+  {
+    "unit_index": 19,
+    "unit": "The Town Mouse & The Country Mouse",
+    "word": "meat",
+    "transcription": "mi:t",
+    "translation": "мясо"
+  },
+  {
+    "unit_index": 19,
+    "unit": "The Town Mouse & The Country Mouse",
+    "word": "pretty",
+    "transcription": "`prıtı",
+    "translation": "приятный, милый, симпатичный, хорошенький; наречие - довольно, достаточно"
+  },
+  {
+    "unit_index": 19,
+    "unit": "The Town Mouse & The Country Mouse",
+    "word": "town",
+    "transcription": "taun",
+    "translation": "город"
+  },
+  {
+    "unit_index": 19,
+    "unit": "The Town Mouse & The Country Mouse",
+    "word": "two",
+    "transcription": "tu:",
+    "translation": "два"
+  },
+  {
+    "unit_index": 19,
+    "unit": "The Town Mouse & The Country Mouse",
+    "word": "very",
+    "transcription": "`verı",
+    "translation": "очень, самый"
+  },
+  {
+    "unit_index": 19,
+    "unit": "The Town Mouse & The Country Mouse",
+    "word": "want",
+    "transcription": "wɔnt",
+    "translation": "хотеть, желать"
+  },
+  {
+    "unit_index": 20,
+    "unit": "Spotlight on the UK: 1. Gardens in the UK",
+    "word": "bird house",
+    "transcription": "`bə:rd haus",
+    "translation": "скворечник"
+  },
+  {
+    "unit_index": 20,
+    "unit": "Spotlight on the UK: 1. Gardens in the UK",
+    "word": "gnome",
+    "transcription": "noum",
+    "translation": "гном, карлик, афоризм, сентенция, поговорка, международный банкир"
+  },
+  {
+    "unit_index": 20,
+    "unit": "Spotlight on the UK: 1. Gardens in the UK",
+    "word": "green house",
+    "transcription": "gri:n haus",
+    "translation": "оранжерея"
+  },
+  {
+    "unit_index": 20,
+    "unit": "Spotlight on the UK: 1. Gardens in the UK",
+    "word": "people",
+    "transcription": "`pi:pl",
+    "translation": "люди"
+  },
+  {
+    "unit_index": 20,
+    "unit": "Spotlight on the UK: 1. Gardens in the UK",
+    "word": "their",
+    "transcription": "ðɛər",
+    "translation": "их (чье?)"
+  },
+  {
+    "unit_index": 20,
+    "unit": "Spotlight on the UK: 1. Gardens in the UK",
+    "word": "them",
+    "transcription": "ðəm",
+    "translation": "их (кого?), им, ими"
+  },
+  {
+    "unit_index": 20,
+    "unit": "Spotlight on the UK: 1. Gardens in the UK",
+    "word": "UK",
+    "transcription": "ju: keı",
+    "translation": "Соединённое Королевство (Великобритании и Северной Ирландии)"
+  },
+  {
+    "unit_index": 21,
+    "unit": "2. Food Favourites! & 3. Crazy about Animals!",
+    "word": "dish",
+    "transcription": "dıʃ",
+    "translation": "блюдо, тарелка"
+  },
+  {
+    "unit_index": 21,
+    "unit": "2. Food Favourites! & 3. Crazy about Animals!",
+    "word": "popular",
+    "transcription": "`pɔ:pjuləʳ",
+    "translation": "популярный, народный, общедоступный, широко известный, общераспространенный"
+  },
+  {
+    "unit_index": 21,
+    "unit": "2. Food Favourites! & 3. Crazy about Animals!",
+    "word": "crazy about",
+    "transcription": "`kreızı ə`baut",
+    "translation": "сходить с ума по чему-либо, кому-либо"
+  },
+  {
+    "unit_index": 21,
+    "unit": "2. Food Favourites! & 3. Crazy about Animals!",
+    "word": "especially",
+    "transcription": "ə`speʃəli",
+    "translation": "особенно, специально, главным образом, сугубо"
+  },
+  {
+    "unit_index": 22,
+    "unit": "4. Teddy Bear Shops",
+    "word": "all kinds of",
+    "transcription": "ɔ:l kaındz ɔv",
+    "translation": "все виды"
+  },
+  {
+    "unit_index": 22,
+    "unit": "4. Teddy Bear Shops",
+    "word": "clothes",
+    "transcription": "klouðz",
+    "translation": "одежда"
+  },
+  {
+    "unit_index": 22,
+    "unit": "4. Teddy Bear Shops",
+    "word": "cute",
+    "transcription": "`kju:t",
+    "translation": "милый, хорошенький, привлекательный"
+  },
+  {
+    "unit_index": 22,
+    "unit": "4. Teddy Bear Shops",
+    "word": "different",
+    "transcription": "`dıfrənt",
+    "translation": "различный, разный, другой, отличный от, необычный, неодинаковый, непохожий, не такой"
+  },
+  {
+    "unit_index": 22,
+    "unit": "4. Teddy Bear Shops",
+    "word": "Great Britain",
+    "transcription": "greıt britən",
+    "translation": "Великобритания"
+  },
+  {
+    "unit_index": 22,
+    "unit": "4. Teddy Bear Shops",
+    "word": "shop",
+    "transcription": "ʃɔp",
+    "translation": "магазин"
+  },
+  {
+    "unit_index": 23,
+    "unit": "5. Beautiful Cornwall!",
+    "word": "beach",
+    "transcription": "`bi:tʃ",
+    "translation": "пляж, взморье, берег моря, отмель, вытаскивать на берег, сажать на мель"
+  },
+  {
+    "unit_index": 23,
+    "unit": "5. Beautiful Cornwall!",
+    "word": "beautiful",
+    "transcription": "`bju:tıful",
+    "translation": "красивый, прекрасный, превосходный, прекрасное, красотка, красивые люди"
+  },
+  {
+    "unit_index": 23,
+    "unit": "5. Beautiful Cornwall!",
+    "word": "southwest",
+    "transcription": "sɑ:uθwest",
+    "translation": "юго-запад, зюйд-вест, к юго-западу, юго-западный"
+  },
+  {
+    "unit_index": 24,
+    "unit": "Spotlight on Russia: 1. Gardens in Russia",
+    "word": "country house",
+    "transcription": "`kʌntri haus",
+    "translation": "загородный дом"
+  },
+  {
+    "unit_index": 24,
+    "unit": "Spotlight on Russia: 1. Gardens in Russia",
+    "word": "fruit",
+    "transcription": "fru:t",
+    "translation": "фрукты"
+  },
+  {
+    "unit_index": 24,
+    "unit": "Spotlight on Russia: 1. Gardens in Russia",
+    "word": "grow",
+    "transcription": "`grou",
+    "translation": "расти, выращивать, увеличиваться, возрасти, становиться, вырастать, отрастить"
+  },
+  {
+    "unit_index": 24,
+    "unit": "Spotlight on Russia: 1. Gardens in Russia",
+    "word": "russia",
+    "transcription": "`rʌʃə",
+    "translation": "Россия, Российская Федерация"
+  },
+  {
+    "unit_index": 24,
+    "unit": "Spotlight on Russia: 1. Gardens in Russia",
+    "word": "vegetable",
+    "transcription": "`vedʒıtəbl",
+    "translation": "овощ"
+  },
+  {
+    "unit_index": 24,
+    "unit": "Spotlight on Russia: 1. Gardens in Russia",
+    "word": "village",
+    "transcription": "`vılıdʒ",
+    "translation": "деревня"
+  },
+  {
+    "unit_index": 25,
+    "unit": "2. Typical Russian food & 3. Pets",
+    "word": "pie",
+    "transcription": "paı",
+    "translation": "пирог; пирожок"
+  },
+  {
+    "unit_index": 25,
+    "unit": "2. Typical Russian food & 3. Pets",
+    "word": "Russian",
+    "transcription": "`rʌʃən",
+    "translation": "русский, российский"
+  },
+  {
+    "unit_index": 25,
+    "unit": "2. Typical Russian food & 3. Pets",
+    "word": "lie",
+    "transcription": "`laı",
+    "translation": "лежать; ложь, обман, лгать, солгать, лежать, находиться, располагаться"
+  },
+  {
+    "unit_index": 25,
+    "unit": "2. Typical Russian food & 3. Pets",
+    "word": "pet",
+    "transcription": "pet",
+    "translation": "питомец, баловень, любимец"
+  },
+  {
+    "unit_index": 25,
+    "unit": "2. Typical Russian food & 3. Pets",
+    "word": "sheepdog",
+    "transcription": "`ʃi:pdɔ:g",
+    "translation": "овчарка, пастушья собака"
+  },
+  {
+    "unit_index": 26,
+    "unit": "4. Old Russian Toys",
+    "word": "souvenir",
+    "transcription": "su:və`nıəʳ",
+    "translation": "сувенир, подарок на память"
+  },
+  {
+    "unit_index": 26,
+    "unit": "4. Old Russian Toys",
+    "word": "take",
+    "transcription": "teık",
+    "translation": "брать, взять"
+  },
+  {
+    "unit_index": 26,
+    "unit": "4. Old Russian Toys",
+    "word": "traditional",
+    "transcription": "trə`dıʃənəl",
+    "translation": "традиционный, основанный на обычае"
+  },
+  {
+    "unit_index": 26,
+    "unit": "4. Old Russian Toys",
+    "word": "wooden",
+    "transcription": "`wudən",
+    "translation": "деревянный"
+  },
+  {
+    "unit_index": 27,
+    "unit": "5. Holidays in Russia",
+    "word": "camp",
+    "transcription": "kæmp",
+    "translation": "детский лагерь; лагерь отдыха, страивать стоянку, разбивать лагерь"
+  },
+  {
+    "unit_index": 27,
+    "unit": "5. Holidays in Russia",
+    "word": "cool",
+    "transcription": "ku:l",
+    "translation": "клевый / крутой (сленг), прохладный, невозмутимый, хладнокровный; неторопливый, спокойный"
+  },
+  {
+    "unit_index": 27,
+    "unit": "5. Holidays in Russia",
+    "word": "north",
+    "transcription": "`nɔ:ʳθ",
+    "translation": "север, норд, к северу, на север, северный"
+  },
+  {
+    "unit_index": 27,
+    "unit": "5. Holidays in Russia",
+    "word": "pick",
+    "transcription": "`pık",
+    "translation": "собирать, выбор, кирка, отбор, плектр, кайла, удар, выбирать, подбирать, ковырять"
+  },
+  {
+    "unit_index": 27,
+    "unit": "5. Holidays in Russia",
+    "word": "seaside",
+    "transcription": "`si:saıd",
+    "translation": "морское побережье; побережье, приморский, берег моря"
+  },
+  {
+    "unit_index": 27,
+    "unit": "5. Holidays in Russia",
+    "word": "song",
+    "transcription": "sɔŋ",
+    "translation": "песня; романс"
+  },
+  {
+    "unit_index": 27,
+    "unit": "5. Holidays in Russia",
+    "word": "south",
+    "transcription": "`sauθ",
+    "translation": "юг, зюйд, южный ветер, к югу, на юг, южный"
+  },
+  {
+    "unit_index": 27,
+    "unit": "5. Holidays in Russia",
+    "word": "warm",
+    "transcription": "wɔ:ʳm",
+    "translation": "теплый; жаркий"
+  }
+]

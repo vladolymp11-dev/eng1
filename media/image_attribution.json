@@ -1,0 +1,1196 @@
+{
+  "brother.jpg": {
+    "word": "brother",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Jackson_5_1969.jpg/330px-Jackson_5_1969.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "children.jpg": {
+    "word": "children",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "daddy.jpg": {
+    "word": "daddy",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Father%27s_love_%28cropped%29.jpg/330px-Father%27s_love_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "friend.jpg": {
+    "word": "friend",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "grandma.jpg": {
+    "word": "grandma",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Favorite_by_Georgios_Iakovidis.jpg/330px-The_Favorite_by_Georgios_Iakovidis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "grandpa.jpg": {
+    "word": "grandpa",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "mummy.jpg": {
+    "word": "mummy",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Portrait_of_a_woman_holding_a_baby_%28I0024828%29.jpg/330px-Portrait_of_a_woman_holding_a_baby_%28I0024828%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "sister.jpg": {
+    "word": "sister",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Little_Julia_tending_the_baby_at_home.jpg/330px-Little_Julia_tending_the_baby_at_home.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "blue.jpg": {
+    "word": "blue",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "family.jpg": {
+    "word": "family",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "green.jpg": {
+    "word": "green",
+    "source": "locally_generated_educational_color_pictogram",
+    "license": "Rendered locally for personal Anki use"
+  },
+  "red.jpg": {
+    "word": "red",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "white.jpg": {
+    "word": "white",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "yellow.jpg": {
+    "word": "yellow",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "bed.jpg": {
+    "word": "bed",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/2008-04-12_Freilichtmuseum_Detmold_%2811%29.jpg/330px-2008-04-12_Freilichtmuseum_Detmold_%2811%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "chair.jpg": {
+    "word": "chair",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Set_of_fourteen_side_chairs_MET_DP110780.jpg/330px-Set_of_fourteen_side_chairs_MET_DP110780.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "home.jpg": {
+    "word": "home",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "house.jpg": {
+    "word": "house",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Katsura_Imperial_Villa_in_Spring.jpg/330px-Katsura_Imperial_Villa_in_Spring.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "radio.jpg": {
+    "word": "radio",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "bathroom.jpg": {
+    "word": "bathroom",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Modern_bath_rooms_and_appliances_-_a_few_suggestions_about_plumbing_valuable_to_home_builders_or_those_about_to_remodel_their_present_dwellings._%281903%29_%2814778178805%29.jpg/330px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "bedroom.jpg": {
+    "word": "bedroom",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Berlin_Villa_Borsig_Tegel_asv2019-08_img09.jpg/330px-Berlin_Villa_Borsig_Tegel_asv2019-08_img09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "black.jpg": {
+    "word": "black",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "brown.jpg": {
+    "word": "brown",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "garden.jpg": {
+    "word": "garden",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Brooklyn_Botanic_Garden_New_York_May_2015_010.jpg/330px-Brooklyn_Botanic_Garden_New_York_May_2015_010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "bath.jpg": {
+    "word": "bath",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Clawfoot_bathtub.jpg/330px-Clawfoot_bathtub.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "door.jpg": {
+    "word": "door",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/L-door.png/330px-L-door.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "eye.jpg": {
+    "word": "eye",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "window.jpg": {
+    "word": "window",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "birthday.jpg": {
+    "word": "birthday",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Happy_family_2.jpg/330px-Happy_family_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "candle.jpg": {
+    "word": "candle",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/LA2_Skultuna_kontorsljusstake.jpg/330px-LA2_Skultuna_kontorsljusstake.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "eight.jpg": {
+    "word": "eight",
+    "source": "generated_number_card",
+    "license": "Public Domain"
+  },
+  "five.jpg": {
+    "word": "five",
+    "source": "generated_number_card",
+    "license": "Public Domain"
+  },
+  "four.jpg": {
+    "word": "four",
+    "source": "generated_number_card",
+    "license": "Public Domain"
+  },
+  "happy.jpg": {
+    "word": "happy",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "nine.jpg": {
+    "word": "nine",
+    "source": "generated_number_card",
+    "license": "Public Domain"
+  },
+  "one.jpg": {
+    "word": "one",
+    "source": "generated_number_card",
+    "license": "Public Domain"
+  },
+  "party.jpg": {
+    "word": "party",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Hip%2C_Hip%2C_Hurrah%21_Artists%E2%80%99_Party%2C_Skagen_%28Peder_Severin_Kr%C3%B8yer%29_-_Gothenburg_Museum_of_Art_-_F_62.tif/lossy-page1-330px-Hip%2C_Hip%2C_Hurrah%21_Artists%E2%80%99_Party%2C_Skagen_%28Peder_Severin_Kr%C3%B8yer%29_-_Gothenburg_Museum_of_Art_-_F_62.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "sad.jpg": {
+    "word": "sad",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "seven.jpg": {
+    "word": "seven",
+    "source": "generated_number_card",
+    "license": "Public Domain"
+  },
+  "ten.jpg": {
+    "word": "ten",
+    "source": "generated_number_card",
+    "license": "Public Domain"
+  },
+  "three.jpg": {
+    "word": "three",
+    "source": "generated_number_card",
+    "license": "Public Domain"
+  },
+  "two.jpg": {
+    "word": "two",
+    "source": "generated_number_card",
+    "license": "Public Domain"
+  },
+  "six.jpg": {
+    "word": "six",
+    "source": "generated_number_card",
+    "license": "Public Domain"
+  },
+  "apple.jpg": {
+    "word": "apple",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pink_lady_and_cross_section.jpg/330px-Pink_lady_and_cross_section.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "banana.jpg": {
+    "word": "banana",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bananavarieties.jpg/330px-Bananavarieties.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "biscuit.jpg": {
+    "word": "biscuit",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Bourbon_and_Custard_Cream.jpeg/330px-Bourbon_and_Custard_Cream.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "burger.jpg": {
+    "word": "burger",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/RedDot_Burger.jpg/330px-RedDot_Burger.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "chips.jpg": {
+    "word": "chips",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/French_Fries.JPG/330px-French_Fries.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "chocolate.jpg": {
+    "word": "chocolate",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Three_Bars_%281%29.jpg/330px-Three_Bars_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "sandwich.jpg": {
+    "word": "sandwich",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Bacon%2C_lettuce%2C_tomato%2C_and_avocado.jpg/330px-Bacon%2C_lettuce%2C_tomato%2C_and_avocado.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "eat.jpg": {
+    "word": "eat",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "milk.jpg": {
+    "word": "milk",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Glass_of_Milk_%2833657535532%29.jpg/330px-Glass_of_Milk_%2833657535532%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "pizza.jpg": {
+    "word": "pizza",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Pizza-3007395.jpg/330px-Pizza-3007395.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "animal.jpg": {
+    "word": "animal",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "bird.jpg": {
+    "word": "bird",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Kleiber_Flug.jpg/330px-Kleiber_Flug.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "chimp.jpg": {
+    "word": "chimp",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg/330px-015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "dance.jpg": {
+    "word": "dance",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Two_dancers.jpg/330px-Two_dancers.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "fish.jpg": {
+    "word": "fish",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Balantiocheilos_melanopterus_-_Karlsruhe_Zoo_02_%28cropped%29.jpg/330px-Balantiocheilos_melanopterus_-_Karlsruhe_Zoo_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "frog.jpg": {
+    "word": "frog",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Red-eyed_Leaf_Frog_%2849661076226%29.jpg/330px-Red-eyed_Leaf_Frog_%2849661076226%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "horse.jpg": {
+    "word": "horse",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Nokota_Horses_cropped.jpg/330px-Nokota_Horses_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "sing.jpg": {
+    "word": "sing",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Ah_cricket_20122_%287364759010%29.jpg/330px-Ah_cricket_20122_%287364759010%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "boy.jpg": {
+    "word": "boy",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Smiling_little_boy_of_Laos.jpg/330px-Smiling_little_boy_of_Laos.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "fly.jpg": {
+    "word": "fly",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "girl.jpg": {
+    "word": "girl",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Young_girl_smiling_in_sunshine_%282%29.jpg/330px-Young_girl_smiling_in_sunshine_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "circus.jpg": {
+    "word": "circus",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "clown.jpg": {
+    "word": "clown",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Auguste_clown_reading_a_book_upside-down.jpg/330px-Auguste_clown_reading_a_book_upside-down.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "funny.jpg": {
+    "word": "funny",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Volunteer_Community_Relations_DVIDS190255.jpg/330px-Volunteer_Community_Relations_DVIDS190255.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "swing.jpg": {
+    "word": "swing",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/MoSchaukel.jpg/330px-MoSchaukel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "ballerina.jpg": {
+    "word": "ballerina",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Corsaire_-Le_Jardin_Anime_-Pierina_Legnani_-Olga_Preobrajenska_-1899.jpg/330px-Corsaire_-Le_Jardin_Anime_-Pierina_Legnani_-Olga_Preobrajenska_-1899.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "doll.jpg": {
+    "word": "doll",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Poup%C3%A9e_c_1870.jpg/330px-Poup%C3%A9e_c_1870.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "toy.jpg": {
+    "word": "toy",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Toy_car_%28AM_1996.165.95%29.jpg/330px-Toy_car_%28AM_1996.165.95%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "ear.jpg": {
+    "word": "ear",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Human_right_ear_%28cropped%29.jpg/330px-Human_right_ear_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "nose.jpg": {
+    "word": "nose",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "ball.jpg": {
+    "word": "ball",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Many_balls.jpg/330px-Many_balls.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "puppet.jpg": {
+    "word": "puppet",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Punch_Puppet%2C_late_19th_century_%28CH_18715435%29.jpg/330px-Punch_Puppet%2C_late_19th_century_%28CH_18715435%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "boat.jpg": {
+    "word": "boat",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Motorboat_at_Kankaria_lake.JPG/330px-Motorboat_at_Kankaria_lake.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "coat.jpg": {
+    "word": "coat",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/FalatJulian.PortretAntoniegoWodzickiego.1900.ws.jpg/330px-FalatJulian.PortretAntoniegoWodzickiego.1900.ws.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "hat.jpg": {
+    "word": "hat",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "holiday.jpg": {
+    "word": "holiday",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "jacket.jpg": {
+    "word": "jacket",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Jacket2-1.jpg/330px-Jacket2-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "summer.jpg": {
+    "word": "summer",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Field_Hamois_Belgium_Luc_Viatour.jpg/330px-Field_Hamois_Belgium_Luc_Viatour.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "wear.jpg": {
+    "word": "wear",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "island.jpg": {
+    "word": "island",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Oahu.jpg/330px-Oahu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "jeans.jpg": {
+    "word": "jeans",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Jeans.jpg/330px-Jeans.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "shoes.jpg": {
+    "word": "shoes",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Skor_fr%C3%A5n_1700-_till_1960-talet_-_Nordiska_Museet_-_NMA.0056302.jpg/330px-Skor_fr%C3%A5n_1700-_till_1960-talet_-_Nordiska_Museet_-_NMA.0056302.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "skirt.jpg": {
+    "word": "skirt",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/A_girl_wearing_white_shoes_and_skirt%3B_April_2016_%2805%29.jpg/330px-A_girl_wearing_white_shoes_and_skirt%3B_April_2016_%2805%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "socks.jpg": {
+    "word": "socks",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/HandKnittedWhiteLaceSock.jpg/330px-HandKnittedWhiteLaceSock.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "autumn.jpg": {
+    "word": "autumn",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/D%C3%BClmen%2C_Wildpark_--_2014_--_3808_color_balanced.jpg/330px-D%C3%BClmen%2C_Wildpark_--_2014_--_3808_color_balanced.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "flower.jpg": {
+    "word": "flower",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Magnolia_grandiflora_-_flower_1.jpg/330px-Magnolia_grandiflora_-_flower_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "sea.jpg": {
+    "word": "sea",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "spring.jpg": {
+    "word": "spring",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Arboretum_Robert_Lenoir_-_Jardin_des_m%C3%A9llif%C3%A8res.jpg/330px-Arboretum_Robert_Lenoir_-_Jardin_des_m%C3%A9llif%C3%A8res.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "sun.jpg": {
+    "word": "sun",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "winter.jpg": {
+    "word": "winter",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Winter_forest_silver.jpg/330px-Winter_forest_silver.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "bread.jpg": {
+    "word": "bread",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Korb_mit_Br%C3%B6tchen.JPG/330px-Korb_mit_Br%C3%B6tchen.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "country.jpg": {
+    "word": "country",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "meat.jpg": {
+    "word": "meat",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/FoodMeat.jpg/330px-FoodMeat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "town.jpg": {
+    "word": "town",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Clear_sky_afternoon_on_the_Ipswich_Waterfront.jpg/330px-Clear_sky_afternoon_on_the_Ipswich_Waterfront.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "clothes.jpg": {
+    "word": "clothes",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "beach.jpg": {
+    "word": "beach",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Beach_at_Fort_Lauderdale.jpg/330px-Beach_at_Fort_Lauderdale.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "beautiful.jpg": {
+    "word": "beautiful",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "southwest.jpg": {
+    "word": "southwest",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Compass-rose-32-pt.svg/330px-Compass-rose-32-pt.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "fruit.jpg": {
+    "word": "fruit",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Fruit_Platter-_Seasonal_Fruits.jpg/330px-Fruit_Platter-_Seasonal_Fruits.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "vegetable.jpg": {
+    "word": "vegetable",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Marketvegetables.jpg/330px-Marketvegetables.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "village.jpg": {
+    "word": "village",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Bourton-on-the-Water_2010_PD_09.JPG/330px-Bourton-on-the-Water_2010_PD_09.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "pie.jpg": {
+    "word": "pie",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Top_down_view_of_peach_pie_%28722379748%29.jpg/330px-Top_down_view_of_peach_pie_%28722379748%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "pet.jpg": {
+    "word": "pet",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/The_usual_suspects%2C_redux_._._._Plus_one_additional_dog._%283587242113%29.jpg/330px-The_usual_suspects%2C_redux_._._._Plus_one_additional_dog._%283587242113%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "sheepdog.jpg": {
+    "word": "sheepdog",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Border_Collie_Macho_Blanco_y_Negro_%28Batman%2C_los_Baganes_Border_Collie%29.jpg/330px-Border_Collie_Macho_Blanco_y_Negro_%28Batman%2C_los_Baganes_Border_Collie%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "traditional.jpg": {
+    "word": "traditional",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "wooden.jpg": {
+    "word": "wooden",
+    "source": "Wikipedia REST API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/16_wood_samples.jpg/330px-16_wood_samples.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "license": "CC BY-SA"
+  },
+  "t-shirt.jpg": {
+    "word": "T-shirt",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "goldfish.jpg": {
+    "word": "goldfish",
+    "source": "Wikimedia Commons",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Exotic_goldfish_diversity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0"
+  },
+  "cute.jpg": {
+    "word": "cute",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "draw.jpg": {
+    "word": "draw",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "and.jpg": {
+    "word": "and",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "fine_thanks.jpg": {
+    "word": "Fine, thanks!",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "go.jpg": {
+    "word": "go",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "goodbye.jpg": {
+    "word": "goodbye",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "hello.jpg": {
+    "word": "hello",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "how_are_you.jpg": {
+    "word": "How are you?",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "i.jpg": {
+    "word": "I",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "lets.jpg": {
+    "word": "Let`s",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "me.jpg": {
+    "word": "me",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "my.jpg": {
+    "word": "my",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "whats_your_name.jpg": {
+    "word": "What`s your name?",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "you.jpg": {
+    "word": "you",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "sit_down.jpg": {
+    "word": "sit down",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "stand_up.jpg": {
+    "word": "stand up",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "colour.jpg": {
+    "word": "colour",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "meet.jpg": {
+    "word": "meet",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "in.jpg": {
+    "word": "in",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "it.jpg": {
+    "word": "it",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "look_at.jpg": {
+    "word": "look at",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "lovely.jpg": {
+    "word": "lovely",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "nice.jpg": {
+    "word": "nice",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "our.jpg": {
+    "word": "our",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "see.jpg": {
+    "word": "see",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "table.jpg": {
+    "word": "table",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "tree_house.jpg": {
+    "word": "tree house",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "whats_this.jpg": {
+    "word": "What`s this?",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "yes.jpg": {
+    "word": "yes",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "he.jpg": {
+    "word": "he",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "no.jpg": {
+    "word": "no",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "she.jpg": {
+    "word": "she",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "where.jpg": {
+    "word": "where",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "living_room.jpg": {
+    "word": "living room",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "make.jpg": {
+    "word": "make",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "on.jpg": {
+    "word": "on",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "how_old_are_you.jpg": {
+    "word": "How old are you?",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "they.jpg": {
+    "word": "they",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "today.jpg": {
+    "word": "today",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "give.jpg": {
+    "word": "give",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "please.jpg": {
+    "word": "please",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "thank_you.jpg": {
+    "word": "Thank you!",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "too.jpg": {
+    "word": "too",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "whats_your_favourite_food.jpg": {
+    "word": "What`s your favourite food?",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "yummy.jpg": {
+    "word": "yummy",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "ice_cream.jpg": {
+    "word": "ice cream",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "orange_juice.jpg": {
+    "word": "orange juice",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "jump.jpg": {
+    "word": "jump",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "run.jpg": {
+    "word": "run",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "swim.jpg": {
+    "word": "swim",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "can.jpg": {
+    "word": "can",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "climb.jpg": {
+    "word": "climb",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "magician.jpg": {
+    "word": "magician",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "have_fun.jpg": {
+    "word": "have fun",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "his.jpg": {
+    "word": "his",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "shelf.jpg": {
+    "word": "shelf",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "teddy_bear.jpg": {
+    "word": "teddy bear",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "toy_box.jpg": {
+    "word": "toy box",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "toy_soldier.jpg": {
+    "word": "toy soldier",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "under.jpg": {
+    "word": "under",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "clever.jpg": {
+    "word": "clever",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "dark_hair.jpg": {
+    "word": "dark hair",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "wonderful.jpg": {
+    "word": "wonderful",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "fair_hair.jpg": {
+    "word": "fair hair",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "jack-in-the-box.jpg": {
+    "word": "jack-in-the-box",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "its_hot.jpg": {
+    "word": "It`s hot!",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "its_raining.jpg": {
+    "word": "It`s raining!",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "its_sunny.jpg": {
+    "word": "It`s sunny!",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "play.jpg": {
+    "word": "play",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "put_on.jpg": {
+    "word": "put on",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "shorts.jpg": {
+    "word": "shorts",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "take_off.jpg": {
+    "word": "take off",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "whats_the_weather_like.jpg": {
+    "word": "What`s the weather like?",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "its_cold.jpg": {
+    "word": "It`s cold!",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "its_windy.jpg": {
+    "word": "it`s windy!",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "magic.jpg": {
+    "word": "magic",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "english.jpg": {
+    "word": "English",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "music.jpg": {
+    "word": "music",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "us.jpg": {
+    "word": "us",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "help.jpg": {
+    "word": "help",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "like.jpg": {
+    "word": "like",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "pretty.jpg": {
+    "word": "pretty",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "very.jpg": {
+    "word": "very",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "want.jpg": {
+    "word": "want",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "bird_house.jpg": {
+    "word": "bird house",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "gnome.jpg": {
+    "word": "gnome",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "green_house.jpg": {
+    "word": "green house",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "people.jpg": {
+    "word": "people",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "their.jpg": {
+    "word": "their",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "them.jpg": {
+    "word": "them",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "uk.jpg": {
+    "word": "UK",
+    "source": "locally_generated_educational_flag_pictogram",
+    "license": "Rendered locally for personal Anki use"
+  },
+  "dish.jpg": {
+    "word": "dish",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "popular.jpg": {
+    "word": "popular",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "crazy_about.jpg": {
+    "word": "crazy about",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "especially.jpg": {
+    "word": "especially",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "all_kinds_of.jpg": {
+    "word": "all kinds of",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "different.jpg": {
+    "word": "different",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "great_britain.jpg": {
+    "word": "Great Britain",
+    "source": "locally_generated_educational_flag_pictogram",
+    "license": "Rendered locally for personal Anki use"
+  },
+  "shop.jpg": {
+    "word": "shop",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "country_house.jpg": {
+    "word": "country house",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "grow.jpg": {
+    "word": "grow",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "russia.jpg": {
+    "word": "russia",
+    "source": "locally_generated_educational_flag_pictogram",
+    "license": "Rendered locally for personal Anki use"
+  },
+  "russian.jpg": {
+    "word": "Russian",
+    "source": "locally_generated_educational_flag_pictogram",
+    "license": "Rendered locally for personal Anki use"
+  },
+  "lie.jpg": {
+    "word": "lie",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "souvenir.jpg": {
+    "word": "souvenir",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "take.jpg": {
+    "word": "take",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "camp.jpg": {
+    "word": "camp",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "cool.jpg": {
+    "word": "cool",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "north.jpg": {
+    "word": "north",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "pick.jpg": {
+    "word": "pick",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "seaside.jpg": {
+    "word": "seaside",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "song.jpg": {
+    "word": "song",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "south.jpg": {
+    "word": "south",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  },
+  "warm.jpg": {
+    "word": "warm",
+    "source": "locally_generated_educational_pictogram",
+    "license": "Rendered locally for personal Anki use using the system emoji font; not a licensed stock photograph"
+  }
+}
