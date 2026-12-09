@@ -1,0 +1,42 @@
+name: Verify live Spotlight 6 source
+
+on:
+  push:
+    branches: [ "fix/spotlight6-source-grk-2" ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  live-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install scraper dependencies
+        run: python -m pip install requests beautifulsoup4
+      - name: Fetch and inspect live Grade 6 vocabulary without changing repository data
+        shell: bash
+        run: |
+          set +e
+          python scrape_spotlight6_words.py
+          scrape_status=$?
+          if [ "$scrape_status" -eq 0 ]; then
+            python - <<'PY'
+          import json
+          from collections import Counter
+          from pathlib import Path
+          entries = json.loads(Path("words_class6.json").read_text(encoding="utf-8"))
+          print(f"TOTAL_ENTRIES={len(entries)}")
+          print("UNIT_COUNTS=" + json.dumps(Counter(item["unit"] for item in entries), ensure_ascii=False))
+          print("SAMPLE_ENTRIES=" + json.dumps(entries[:12], ensure_ascii=False))
+          PY
+          fi
+          git checkout -- words_class6.json
+          exit "$scrape_status"
