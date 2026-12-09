@@ -33,7 +33,7 @@ jobs:
         run: python audit_spotlight6_source.py
 
   spotlight6-candidate-media:
-    if: (github.event_name == 'pull_request' && github.head_ref == 'fix/spotlight6-source-grk-2') || (github.event_name == 'push' && github.ref_name == 'fix/spotlight6-source-grk-2')
+    if: (github.event_name == 'pull_request' && github.head_ref == 'fix/spotlight6-source-grk-2') || (github.event_name == 'push' && github.ref == 'refs/heads/fix/spotlight6-source-grk-2')
     runs-on: ubuntu-latest
     timeout-minutes: 360
     steps:
