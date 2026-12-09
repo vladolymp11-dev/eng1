@@ -48,6 +48,7 @@ jobs:
             echo "No media changes to commit."
           else
             git commit -m "Refresh class ${{ inputs.school_class }} vocabulary photos"
+            # Rebase onto the latest branch tip before pushing the generated media.
             git pull --rebase origin "${GITHUB_REF_NAME}"
             git push
           fi
