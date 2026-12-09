@@ -2,93 +2,72 @@
   {
     "word": "activity",
     "filename": "spotlight4_activity.jpg",
-    "method": "wikimedia_commons_photo",
-    "title": "Activity in Korea 2.jpg",
-    "creator": "Pauloleong2002",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Activity_in_Korea_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "landing_page": "https://commons.wikimedia.org/wiki/File:Activity_in_Korea_2.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "query": "activity",
-    "match_score": 3.75
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3c3.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Starter Unit",
+    "search_error": ""
   },
   {
     "word": "back together",
     "filename": "spotlight4_back_together.jpg",
-    "method": "wikimedia_commons_photo",
-    "title": "Building Back Together (1).png",
-    "creator": "Building Back Together",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Building_Back_Together_%281%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "landing_page": "https://commons.wikimedia.org/wiki/File:Building_Back_Together_%281%29.png",
-    "license": "Public domain",
-    "license_url": "",
-    "query": "back together",
-    "match_score": 3.87
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f91d.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Starter Unit",
+    "search_error": ""
   },
   {
     "word": "feel",
     "filename": "spotlight4_feel.jpg",
-    "method": "wikimedia_commons_photo",
-    "title": "FEEL Happy Table.JPG",
-    "creator": "KKPCW",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/FEEL_Happy_Table.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "landing_page": "https://commons.wikimedia.org/wiki/File:FEEL_Happy_Table.JPG",
-    "license": "CC BY 3.0",
-    "license_url": "https://creativecommons.org/licenses/by/3.0",
-    "query": "feel",
-    "match_score": 3.87
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f60a.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Starter Unit",
+    "search_error": ""
   },
   {
     "word": "hope",
     "filename": "spotlight4_hope.jpg",
-    "method": "wikimedia_commons_photo",
-    "title": "Hope, BC - municipal building.jpg",
-    "creator": "Joe Mabel",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Hope%2C_BC_-_municipal_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "landing_page": "https://commons.wikimedia.org/wiki/File:Hope%2C_BC_-_municipal_building.jpg",
-    "license": "CC BY-SA 3.0",
-    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "query": "hope",
-    "match_score": 3.87
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f31f.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Starter Unit",
+    "search_error": ""
   },
   {
     "word": "join",
     "filename": "spotlight4_join.jpg",
-    "method": "wikimedia_commons_photo",
-    "title": "Benjamin Franklin - Join or Die.jpg",
-    "creator": "Benjamin Franklin",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Benjamin_Franklin_-_Join_or_Die.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "landing_page": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_-_Join_or_Die.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "query": "join",
-    "match_score": 3.87
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f91d.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Starter Unit",
+    "search_error": ""
   },
   {
     "word": "remember",
     "filename": "spotlight4_remember.jpg",
-    "method": "wikimedia_commons_photo",
-    "title": "A Night to Remember publicity still (1958).jpg",
-    "creator": "The Rank Organisation",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/A_Night_to_Remember_publicity_still_%281958%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "landing_page": "https://commons.wikimedia.org/wiki/File:A_Night_to_Remember_publicity_still_%281958%29.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "query": "remember",
-    "match_score": 3.75
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f9e0.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Starter Unit",
+    "search_error": ""
   },
   {
     "word": "same",
     "filename": "spotlight4_same.jpg",
-    "method": "wikimedia_commons_photo",
-    "title": "2014 Same 01.jpg",
-    "creator": "Jose Fernando Real",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/2014_Same_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "landing_page": "https://commons.wikimedia.org/wiki/File:2014_Same_01.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "query": "same",
-    "match_score": 3.75
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f46f.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Starter Unit",
+    "search_error": ""
   },
   {
     "word": "camera",
@@ -119,15 +98,12 @@
   {
     "word": "friendly",
     "filename": "spotlight4_friendly.jpg",
-    "method": "wikimedia_commons_photo",
-    "title": "20180602 FIFA Friendly Match Austria vs. Germany Rainer Pariasek 850 0540.jpg",
-    "creator": "Granada",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/20180602_FIFA_Friendly_Match_Austria_vs._Germany_Rainer_Pariasek_850_0540.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "landing_page": "https://commons.wikimedia.org/wiki/File:20180602_FIFA_Friendly_Match_Austria_vs._Germany_Rainer_Pariasek_850_0540.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "query": "friendly",
-    "match_score": 3.87
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f917.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 1 Unit 1: One big happy family!",
+    "search_error": ""
   },
   {
     "word": "glove",
@@ -184,28 +160,50 @@
   {
     "word": "kind",
     "filename": "spotlight4_kind.jpg",
-    "method": "wikimedia_commons_photo",
-    "title": "George Clooney Richard Kind Jay Kelly-66.jpg",
-    "creator": "Bryan Berlin",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/George_Clooney_Richard_Kind_Jay_Kelly-66.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "landing_page": "https://commons.wikimedia.org/wiki/File:George_Clooney_Richard_Kind_Jay_Kelly-66.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "query": "kind",
-    "match_score": 3.75
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f917.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 1 Unit 1: One big happy family!",
+    "search_error": ""
   },
   {
     "word": "mobile phone",
     "filename": "spotlight4_mobile_phone.jpg",
-    "method": "wikimedia_commons_photo",
-    "title": "Handy schrott mobile phone scrap.jpg",
-    "creator": "MikroLogika",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Handy_schrott_mobile_phone_scrap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "landing_page": "https://commons.wikimedia.org/wiki/File:Handy_schrott_mobile_phone_scrap.jpg",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "query": "mobile phone",
-    "match_score": 4.34
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4f1.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 1 Unit 1: One big happy family!"
+  },
+  {
+    "word": "roller blades",
+    "filename": "spotlight4_roller_blades.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f6fc.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 1 Unit 1: One big happy family!"
+  },
+  {
+    "word": "slim",
+    "filename": "spotlight4_slim.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f9cd.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 1 Unit 1: One big happy family!",
+    "search_error": ""
+  },
+  {
+    "word": "sporty",
+    "filename": "spotlight4_sporty.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3c3.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 1 Unit 1: One big happy family!",
+    "search_error": ""
   },
   {
     "word": "vet",
@@ -234,6 +232,76 @@
     "match_score": 3.87
   },
   {
+    "word": "What does he look like?",
+    "filename": "spotlight4_what_does_he_look_like.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f9d1.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 1 Unit 1: One big happy family!",
+    "search_error": ""
+  },
+  {
+    "word": "What`s he like?",
+    "filename": "spotlight4_what_s_he_like.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f9d1.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 1 Unit 1: One big happy family!",
+    "search_error": ""
+  },
+  {
+    "word": "best friend",
+    "filename": "spotlight4_best_friend.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f46b.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 1 Unit 2: My best friend!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+best+friend&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "both",
+    "filename": "spotlight4_both.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f46f.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 1 Unit 2: My best friend!",
+    "search_error": ""
+  },
+  {
+    "word": "crew",
+    "filename": "spotlight4_crew.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f6a2.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 1 Unit 2: My best friend!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+crew&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "dive",
+    "filename": "spotlight4_dive.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f93f.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 1 Unit 2: My best friend!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+dive&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "glue",
+    "filename": "spotlight4_glue.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f9f4.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 1 Unit 2: My best friend!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+glue&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
     "word": "play the violin",
     "filename": "spotlight4_play_the_violin.jpg",
     "method": "wikimedia_commons_photo",
@@ -245,6 +313,34 @@
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "query": "play the violin",
     "match_score": 2.9
+  },
+  {
+    "word": "plump",
+    "filename": "spotlight4_plump.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f9cd.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 1 Unit 2: My best friend!"
+  },
+  {
+    "word": "quite",
+    "filename": "spotlight4_quite.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f44d.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 1 Unit 2: My best friend!",
+    "search_error": ""
+  },
+  {
+    "word": "skate",
+    "filename": "spotlight4_skate.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/26f8.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 1 Unit 2: My best friend!"
   },
   {
     "word": "ski",
@@ -260,6 +356,25 @@
     "match_score": 3.87
   },
   {
+    "word": "sound",
+    "filename": "spotlight4_sound.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f50a.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 1 Unit 2: My best friend!",
+    "search_error": ""
+  },
+  {
+    "word": "stick together",
+    "filename": "spotlight4_stick_together.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f91d.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 1 Unit 2: My best friend!"
+  },
+  {
     "word": "surf",
     "filename": "spotlight4_surf.jpg",
     "method": "wikimedia_commons_photo",
@@ -271,6 +386,16 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "query": "surf",
     "match_score": 3.75
+  },
+  {
+    "word": "always",
+    "filename": "spotlight4_always.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f501.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": ""
   },
   {
     "word": "bake",
@@ -299,6 +424,16 @@
     "match_score": 3.87
   },
   {
+    "word": "baker`s",
+    "filename": "spotlight4_baker_s.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3ea.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": ""
+  },
+  {
     "word": "carry",
     "filename": "spotlight4_carry.jpg",
     "method": "wikimedia_commons_photo",
@@ -310,6 +445,275 @@
     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "query": "carry",
     "match_score": 3.75
+  },
+  {
+    "word": "clean",
+    "filename": "spotlight4_clean.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f9f9.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+clean&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "curtain",
+    "filename": "spotlight4_curtain.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1fa91.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+curtain&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "fix",
+    "filename": "spotlight4_fix.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f527.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+fix&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "garage",
+    "filename": "spotlight4_garage.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3e0.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+garage&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "go shopping",
+    "filename": "spotlight4_go_shopping.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f6cd.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+go+shopping&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "greengrocer",
+    "filename": "spotlight4_greengrocer.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f6d2.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+greengrocer+shop+fruit+vegetables&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "greengrocer`s",
+    "filename": "spotlight4_greengrocer_s.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f6d2.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+greengrocer+shop+fruit+vegetables&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "hospital",
+    "filename": "spotlight4_hospital.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3e5.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+hospital&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "injection",
+    "filename": "spotlight4_injection.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f489.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+injection&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "mechanic",
+    "filename": "spotlight4_mechanic.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f527.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+mechanic&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "never",
+    "filename": "spotlight4_never.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f6ab.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": ""
+  },
+  {
+    "word": "nurse",
+    "filename": "spotlight4_nurse.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f469-200d-2695-fe0f.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+nurse&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "play sports",
+    "filename": "spotlight4_play_sports.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3c5.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+play+sports&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "post office",
+    "filename": "spotlight4_post_office.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3e4.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+post+office&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "postman",
+    "filename": "spotlight4_postman.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4ee.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+postman&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "serve",
+    "filename": "spotlight4_serve.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f37d.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+serve&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "sick",
+    "filename": "spotlight4_sick.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f912.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+sick&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "sometimes",
+    "filename": "spotlight4_sometimes.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f570.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": ""
+  },
+  {
+    "word": "station",
+    "filename": "spotlight4_station.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f689.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+railway+station&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "usually",
+    "filename": "spotlight4_usually.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4c5.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": ""
+  },
+  {
+    "word": "waiter",
+    "filename": "spotlight4_waiter.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f482.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+waiter&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "wake up",
+    "filename": "spotlight4_wake_up.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/23f0.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+wake+up&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "wash the dishes",
+    "filename": "spotlight4_wash_the_dishes.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f9fc.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 3: The Animal Hospital",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+wash+the+dishes&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "badminton",
+    "filename": "spotlight4_badminton.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3f8.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 4: Work and play!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+badminton&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "baseball",
+    "filename": "spotlight4_baseball.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/26be.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 4: Work and play!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+baseball&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "doctor",
+    "filename": "spotlight4_doctor.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f468-200d-2695-fe0f.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 4: Work and play!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+doctor&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "free time",
+    "filename": "spotlight4_free_time.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3d6.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 4: Work and play!"
   },
   {
     "word": "hockey",
@@ -338,6 +742,33 @@
     "match_score": 3.87
   },
   {
+    "word": "month",
+    "filename": "spotlight4_month.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4c5.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 4: Work and play!"
+  },
+  {
+    "word": "parcel",
+    "filename": "spotlight4_parcel.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4e6.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 4: Work and play!"
+  },
+  {
+    "word": "pay",
+    "filename": "spotlight4_pay.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4b3.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 4: Work and play!"
+  },
+  {
     "word": "police officer",
     "filename": "spotlight4_police_officer.jpg",
     "method": "wikimedia_commons_photo",
@@ -349,6 +780,15 @@
     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "query": "police officer",
     "match_score": 4.1
+  },
+  {
+    "word": "polite",
+    "filename": "spotlight4_polite.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f64f.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 4: Work and play!"
   },
   {
     "word": "postcard",
@@ -375,6 +815,315 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "query": "sports centre",
     "match_score": 4.34
+  },
+  {
+    "word": "surprise",
+    "filename": "spotlight4_surprise.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f381.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 4: Work and play!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+surprise&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "volleyball",
+    "filename": "spotlight4_volleyball.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3d0.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 4: Work and play!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+volleyball&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "wait",
+    "filename": "spotlight4_wait.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/23f3.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 4: Work and play!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+wait&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "week",
+    "filename": "spotlight4_week.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4c6.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 2 Unit 4: Work and play!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+week&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "whistle",
+    "filename": "spotlight4_whistle.jpg",
+    "method": "local_pictogram",
+    "url": "",
+    "license": "Locally generated",
+    "license_url": "",
+    "unit": "Module 2 Unit 4: Work and play!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+whistle&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "basket",
+    "filename": "spotlight4_basket.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f9fa.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 5: Pirate`s fruit salad!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+basket&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "beans",
+    "filename": "spotlight4_beans.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1fad8.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 5: Pirate`s fruit salad!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+beans+food&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "butter",
+    "filename": "spotlight4_butter.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f9c8.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 5: Pirate`s fruit salad!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+butter&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "coconut",
+    "filename": "spotlight4_coconut.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f965.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 5: Pirate`s fruit salad!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+coconut&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "easy",
+    "filename": "spotlight4_easy.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f44c.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 5: Pirate`s fruit salad!",
+    "search_error": ""
+  },
+  {
+    "word": "flour",
+    "filename": "spotlight4_flour.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f35e.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 5: Pirate`s fruit salad!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+flour&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "It`s your turn",
+    "filename": "spotlight4_it_s_your_turn.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f449.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 5: Pirate`s fruit salad!",
+    "search_error": ""
+  },
+  {
+    "word": "lemon",
+    "filename": "spotlight4_lemon.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f34b.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 5: Pirate`s fruit salad!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+lemon&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "make sure",
+    "filename": "spotlight4_make_sure.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f50d.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 5: Pirate`s fruit salad!",
+    "search_error": ""
+  },
+  {
+    "word": "mango",
+    "filename": "spotlight4_mango.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f96d.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 5: Pirate`s fruit salad!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+mango&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "olive oil",
+    "filename": "spotlight4_olive_oil.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f6e2.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 5: Pirate`s fruit salad!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+olive+oil&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "pass",
+    "filename": "spotlight4_pass.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f91d.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 5: Pirate`s fruit salad!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+pass+object+hand&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "pepper",
+    "filename": "spotlight4_pepper.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1fad1.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 5: Pirate`s fruit salad!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+pepper&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "pineapple",
+    "filename": "spotlight4_pineapple.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f34d.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 5: Pirate`s fruit salad!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+pineapple&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "put",
+    "filename": "spotlight4_put.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4e5.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 5: Pirate`s fruit salad!"
+  },
+  {
+    "word": "salt",
+    "filename": "spotlight4_salt.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f9c2.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 5: Pirate`s fruit salad!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+salt&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "sugar",
+    "filename": "spotlight4_sugar.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f36c.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 5: Pirate`s fruit salad!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+sugar&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "tasty",
+    "filename": "spotlight4_tasty.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f60b.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 5: Pirate`s fruit salad!",
+    "search_error": ""
+  },
+  {
+    "word": "tomato",
+    "filename": "spotlight4_tomato.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f345.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 5: Pirate`s fruit salad!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+tomato&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "treat",
+    "filename": "spotlight4_treat.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f370.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 5: Pirate`s fruit salad!",
+    "search_error": ""
+  },
+  {
+    "word": "bar",
+    "filename": "spotlight4_bar.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f36b.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 6: Make a meal of it!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+chocolate+bar&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "barbecue",
+    "filename": "spotlight4_barbecue.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f373.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 6: Make a meal of it!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+barbecue&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "beef",
+    "filename": "spotlight4_beef.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f969.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 6: Make a meal of it!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+beef&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "bottle",
+    "filename": "spotlight4_bottle.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f37e.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 6: Make a meal of it!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+bottle&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "carton",
+    "filename": "spotlight4_carton.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f9c3.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 6: Make a meal of it!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+carton+milk&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "cherry",
+    "filename": "spotlight4_cherry.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f352.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 6: Make a meal of it!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+cherry&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
   },
   {
     "word": "cookie",
@@ -429,6 +1178,15 @@
     "match_score": 3.75
   },
   {
+    "word": "kilo",
+    "filename": "spotlight4_kilo.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/2696.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 6: Make a meal of it!"
+  },
+  {
     "word": "lamb",
     "filename": "spotlight4_lamb.jpg",
     "method": "wikimedia_commons_photo",
@@ -440,6 +1198,15 @@
     "license_url": "",
     "query": "lamb",
     "match_score": 3.87
+  },
+  {
+    "word": "loaf",
+    "filename": "spotlight4_loaf.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f35e.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 6: Make a meal of it!"
   },
   {
     "word": "onion",
@@ -455,6 +1222,15 @@
     "match_score": 3.87
   },
   {
+    "word": "packet",
+    "filename": "spotlight4_packet.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4e6.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 6: Make a meal of it!"
+  },
+  {
     "word": "paella",
     "filename": "spotlight4_paella.jpg",
     "method": "wikimedia_commons_photo",
@@ -466,6 +1242,356 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "query": "paella",
     "match_score": 3.87
+  },
+  {
+    "word": "snack",
+    "filename": "spotlight4_snack.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f36a.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 6: Make a meal of it!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+snack&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "sushi",
+    "filename": "spotlight4_sushi.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f363.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 6: Make a meal of it!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+sushi&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "taste",
+    "filename": "spotlight4_taste.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f60b.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 6: Make a meal of it!",
+    "search_error": ""
+  },
+  {
+    "word": "tin",
+    "filename": "spotlight4_tin.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f96b.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 6: Make a meal of it!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+tin+can&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "world",
+    "filename": "spotlight4_world.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f30d.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 6: Make a meal of it!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+world&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "yogurt",
+    "filename": "spotlight4_yogurt.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f95b.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 3 Unit 6: Make a meal of it!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+yogurt&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "cookery book",
+    "filename": "spotlight4_cookery_book.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4d6.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 4 Unit 7: Funny animals!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+cookery+book&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "giraffe",
+    "filename": "spotlight4_giraffe.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f992.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 4 Unit 7: Funny animals!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+giraffe&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "lazy",
+    "filename": "spotlight4_lazy.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f634.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 4 Unit 7: Funny animals!",
+    "search_error": ""
+  },
+  {
+    "word": "lunchtime",
+    "filename": "spotlight4_lunchtime.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f37d.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 4 Unit 7: Funny animals!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+lunchtime&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "seal",
+    "filename": "spotlight4_seal.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f9ad.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 4 Unit 7: Funny animals!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+seal+animal&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "zoo",
+    "filename": "spotlight4_zoo.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f99b.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 4 Unit 7: Funny animals!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+zoo&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "a whale of a time",
+    "filename": "spotlight4_a_whale_of_a_time.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f389.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 4 Unit 8: Wild about animals!",
+    "search_error": ""
+  },
+  {
+    "word": "amazing",
+    "filename": "spotlight4_amazing.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f929.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 4 Unit 8: Wild about animals!",
+    "search_error": ""
+  },
+  {
+    "word": "carnivore",
+    "filename": "spotlight4_carnivore.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f43b.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 4 Unit 8: Wild about animals!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+carnivore&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "cuckoo",
+    "filename": "spotlight4_cuckoo.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f426.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 4 Unit 8: Wild about animals!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+cuckoo&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "elephant seal",
+    "filename": "spotlight4_elephant_seal.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f9ad.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 4 Unit 8: Wild about animals!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+elephant+seal+animal&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "herbivore",
+    "filename": "spotlight4_herbivore.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f98c.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 4 Unit 8: Wild about animals!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+herbivore&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "journey",
+    "filename": "spotlight4_journey.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f5fa.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 4 Unit 8: Wild about animals!",
+    "search_error": ""
+  },
+  {
+    "word": "omnivore",
+    "filename": "spotlight4_omnivore.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f437.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 4 Unit 8: Wild about animals!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+omnivore&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "panda",
+    "filename": "spotlight4_panda.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f43c.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 4 Unit 8: Wild about animals!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+panda&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "passport",
+    "filename": "spotlight4_passport.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f6c2.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 4 Unit 8: Wild about animals!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+passport&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "plant",
+    "filename": "spotlight4_plant.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f331.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 4 Unit 8: Wild about animals!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+plant+flower&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "rubbish",
+    "filename": "spotlight4_rubbish.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f5d1.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 4 Unit 8: Wild about animals!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+rubbish&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "suitcase",
+    "filename": "spotlight4_suitcase.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f9f3.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 4 Unit 8: Wild about animals!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+suitcase&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "ticket",
+    "filename": "spotlight4_ticket.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3ab.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 4 Unit 8: Wild about animals!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+ticket&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "delicious",
+    "filename": "spotlight4_delicious.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f60b.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 5 Unit 9: Tea party! & Unit 10: All our yesterdays!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+delicious&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "yesterday",
+    "filename": "spotlight4_yesterday.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4c6.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 5 Unit 9: Tea party! & Unit 10: All our yesterdays!",
+    "search_error": ""
+  },
+  {
+    "word": "angry",
+    "filename": "spotlight4_angry.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f620.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 5 Unit 9: Tea party! & Unit 10: All our yesterdays!",
+    "search_error": ""
+  },
+  {
+    "word": "bored",
+    "filename": "spotlight4_bored.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f971.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 5 Unit 9: Tea party! & Unit 10: All our yesterdays!",
+    "search_error": ""
+  },
+  {
+    "word": "dream",
+    "filename": "spotlight4_dream.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4ad.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 5 Unit 9: Tea party! & Unit 10: All our yesterdays!",
+    "search_error": ""
+  },
+  {
+    "word": "calendar",
+    "filename": "spotlight4_calendar.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4c5.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 5 Unit 9: Tea party! & Unit 10: All our yesterdays!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+calendar&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "dancer",
+    "filename": "spotlight4_dancer.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f483.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 5 Unit 9: Tea party! & Unit 10: All our yesterdays!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+dancer&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "scared",
+    "filename": "spotlight4_scared.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f628.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 5 Unit 9: Tea party! & Unit 10: All our yesterdays!",
+    "search_error": ""
+  },
+  {
+    "word": "tired",
+    "filename": "spotlight4_tired.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f634.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 5 Unit 9: Tea party! & Unit 10: All our yesterdays!",
+    "search_error": ""
   },
   {
     "word": "finish line",
@@ -494,6 +1620,16 @@
     "match_score": 3.75
   },
   {
+    "word": "soon",
+    "filename": "spotlight4_soon.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/23f3.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 6 Unit 11: The Hare and the Tortoise & Unit 12: Once upon a time!",
+    "search_error": ""
+  },
+  {
     "word": "beanstalk",
     "filename": "spotlight4_beanstalk.jpg",
     "method": "wikimedia_commons_photo",
@@ -518,6 +1654,16 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "query": "bumblebee",
     "match_score": 3.75
+  },
+  {
+    "word": "discover",
+    "filename": "spotlight4_discover.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f50e.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 6 Unit 11: The Hare and the Tortoise & Unit 12: Once upon a time!",
+    "search_error": ""
   },
   {
     "word": "saxophone",
@@ -585,6 +1731,26 @@
     "match_score": 3.87
   },
   {
+    "word": "loud",
+    "filename": "spotlight4_loud.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f50a.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 7 Unit 13: The best of times! & Unit 14: Magic moments!",
+    "search_error": ""
+  },
+  {
+    "word": "shy",
+    "filename": "spotlight4_shy.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f633.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 7 Unit 13: The best of times! & Unit 14: Magic moments!",
+    "search_error": ""
+  },
+  {
     "word": "trumpet",
     "filename": "spotlight4_trumpet.jpg",
     "method": "wikimedia_commons_photo",
@@ -596,6 +1762,15 @@
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "query": "trumpet",
     "match_score": 3.87
+  },
+  {
+    "word": "go camping",
+    "filename": "spotlight4_go_camping.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3d5.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 8 Unit 15: Good times ahead!"
   },
   {
     "word": "go to the lake",
@@ -611,6 +1786,265 @@
     "match_score": 2.9
   },
   {
+    "word": "go to the mountains",
+    "filename": "spotlight4_go_to_the_mountains.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/26f0.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 8 Unit 15: Good times ahead!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+go+to+the+mountains&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "go to the seaside",
+    "filename": "spotlight4_go_to_the_seaside.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3d6.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 8 Unit 15: Good times ahead!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+go+to+the+seaside&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "boots",
+    "filename": "spotlight4_boots.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f462.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 8 Unit 16: Hello, sunshine!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+boots&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "cloudy",
+    "filename": "spotlight4_cloudy.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/2601.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 8 Unit 16: Hello, sunshine!",
+    "search_error": ""
+  },
+  {
+    "word": "Coliseum",
+    "filename": "spotlight4_coliseum.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3db.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 8 Unit 16: Hello, sunshine!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+Coliseum&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "flippers",
+    "filename": "spotlight4_flippers.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3ca.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 8 Unit 16: Hello, sunshine!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+flippers&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "rainy",
+    "filename": "spotlight4_rainy.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f327.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 8 Unit 16: Hello, sunshine!",
+    "search_error": ""
+  },
+  {
+    "word": "sleeping bag",
+    "filename": "spotlight4_sleeping_bag.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f6cc.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 8 Unit 16: Hello, sunshine!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+sleeping+bag&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "sunglasses",
+    "filename": "spotlight4_sunglasses.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f576.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 8 Unit 16: Hello, sunshine!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+sunglasses&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "swimming trunks",
+    "filename": "spotlight4_swimming_trunks.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3ca.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 8 Unit 16: Hello, sunshine!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+swimming+trunks&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "swimsuit",
+    "filename": "spotlight4_swimsuit.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f459.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 8 Unit 16: Hello, sunshine!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+swimsuit&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "tent",
+    "filename": "spotlight4_tent.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/26fa.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Module 8 Unit 16: Hello, sunshine!",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+tent&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "break a rule",
+    "filename": "spotlight4_break_a_rule.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f6ab.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Goldilocks and the Three Bears",
+    "search_error": ""
+  },
+  {
+    "word": "check",
+    "filename": "spotlight4_check.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/2611.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Goldilocks and the Three Bears",
+    "search_error": ""
+  },
+  {
+    "word": "curl",
+    "filename": "spotlight4_curl.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f9b1.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Goldilocks and the Three Bears",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+curl&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "fair",
+    "filename": "spotlight4_fair.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/2696.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Goldilocks and the Three Bears",
+    "search_error": ""
+  },
+  {
+    "word": "golden",
+    "filename": "spotlight4_golden.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f31f.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Goldilocks and the Three Bears",
+    "search_error": ""
+  },
+  {
+    "word": "horrid",
+    "filename": "spotlight4_horrid.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f631.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Goldilocks and the Three Bears",
+    "search_error": ""
+  },
+  {
+    "word": "in a hurry",
+    "filename": "spotlight4_in_a_hurry.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3c3.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Goldilocks and the Three Bears",
+    "search_error": ""
+  },
+  {
+    "word": "inside",
+    "filename": "spotlight4_inside.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f6aa.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Goldilocks and the Three Bears",
+    "search_error": ""
+  },
+  {
+    "word": "knock",
+    "filename": "spotlight4_knock.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f6aa.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Goldilocks and the Three Bears",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+knock&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "luck",
+    "filename": "spotlight4_luck.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f340.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Goldilocks and the Three Bears",
+    "search_error": ""
+  },
+  {
+    "word": "mine",
+    "filename": "spotlight4_mine.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f448.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Goldilocks and the Three Bears"
+  },
+  {
+    "word": "mistake",
+    "filename": "spotlight4_mistake.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/274c.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Goldilocks and the Three Bears",
+    "search_error": ""
+  },
+  {
+    "word": "naughty",
+    "filename": "spotlight4_naughty.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f61c.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Goldilocks and the Three Bears",
+    "search_error": ""
+  },
+  {
+    "word": "never mind",
+    "filename": "spotlight4_never_mind.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f44c.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Goldilocks and the Three Bears",
+    "search_error": ""
+  },
+  {
     "word": "oats",
     "filename": "spotlight4_oats.jpg",
     "method": "wikimedia_commons_photo",
@@ -622,6 +2056,26 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "query": "oats",
     "match_score": 3.75
+  },
+  {
+    "word": "on my way",
+    "filename": "spotlight4_on_my_way.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f6b6.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Goldilocks and the Three Bears",
+    "search_error": ""
+  },
+  {
+    "word": "outside",
+    "filename": "spotlight4_outside.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3e1.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Goldilocks and the Three Bears",
+    "search_error": ""
   },
   {
     "word": "porridge",
@@ -650,6 +2104,54 @@
     "match_score": 3.75
   },
   {
+    "word": "remind",
+    "filename": "spotlight4_remind.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f514.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Goldilocks and the Three Bears",
+    "search_error": ""
+  },
+  {
+    "word": "return",
+    "filename": "spotlight4_return.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f519.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Goldilocks and the Three Bears"
+  },
+  {
+    "word": "share",
+    "filename": "spotlight4_share.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f91d.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Goldilocks and the Three Bears",
+    "search_error": ""
+  },
+  {
+    "word": "soft",
+    "filename": "spotlight4_soft.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f9f8.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Goldilocks and the Three Bears",
+    "search_error": ""
+  },
+  {
+    "word": "tune",
+    "filename": "spotlight4_tune.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3b5.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Goldilocks and the Three Bears"
+  },
+  {
     "word": "wood",
     "filename": "spotlight4_wood.jpg",
     "method": "wikimedia_commons_photo",
@@ -661,6 +2163,16 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "query": "wood",
     "match_score": 3.75
+  },
+  {
+    "word": "worry",
+    "filename": "spotlight4_worry.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f61f.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Goldilocks and the Three Bears",
+    "search_error": ""
   },
   {
     "word": "capital",
@@ -676,6 +2188,55 @@
     "match_score": 3.75
   },
   {
+    "word": "for a while",
+    "filename": "spotlight4_for_a_while.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/23f3.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries",
+    "search_error": ""
+  },
+  {
+    "word": "is called",
+    "filename": "spotlight4_is_called.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4ac.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries",
+    "search_error": ""
+  },
+  {
+    "word": "project",
+    "filename": "spotlight4_project.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4bb.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries"
+  },
+  {
+    "word": "almost",
+    "filename": "spotlight4_almost.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3af.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries",
+    "search_error": ""
+  },
+  {
+    "word": "at least",
+    "filename": "spotlight4_at_least.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4ca.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries",
+    "search_error": ""
+  },
+  {
     "word": "bread pudding",
     "filename": "spotlight4_bread_pudding.jpg",
     "method": "wikimedia_commons_photo",
@@ -687,6 +2248,185 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "query": "bread pudding",
     "match_score": 4.34
+  },
+  {
+    "word": "dessert",
+    "filename": "spotlight4_dessert.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f370.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+dessert&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "dinner",
+    "filename": "spotlight4_dinner.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f37d.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+dinner&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "follow",
+    "filename": "spotlight4_follow.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f6b6.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries"
+  },
+  {
+    "word": "ingredients",
+    "filename": "spotlight4_ingredients.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f372.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+ingredients&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "jam tart",
+    "filename": "spotlight4_jam_tart.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f967.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+jam+tart&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "lemon meringue",
+    "filename": "spotlight4_lemon_meringue.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f967.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+lemon+meringue&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "simple",
+    "filename": "spotlight4_simple.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f44c.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries",
+    "search_error": ""
+  },
+  {
+    "word": "fun-loving",
+    "filename": "spotlight4_fun_loving.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f389.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries",
+    "search_error": ""
+  },
+  {
+    "word": "hug",
+    "filename": "spotlight4_hug.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f917.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+hug&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "river",
+    "filename": "spotlight4_river.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f30a.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+river&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "balloon",
+    "filename": "spotlight4_balloon.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f388.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+balloon&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "birthday boy",
+    "filename": "spotlight4_birthday_boy.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f382.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+birthday+boy&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "birthday girl",
+    "filename": "spotlight4_birthday_girl.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f382.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+birthday+girl&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "fleece",
+    "filename": "spotlight4_fleece.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f9e5.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+fleece&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "pull down",
+    "filename": "spotlight4_pull_down.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3d7.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+pull+down&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "brilliant",
+    "filename": "spotlight4_brilliant.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4a1.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries",
+    "search_error": ""
+  },
+  {
+    "word": "it is worth it",
+    "filename": "spotlight4_it_is_worth_it.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4b0.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries",
+    "search_error": ""
+  },
+  {
+    "word": "ride",
+    "filename": "spotlight4_ride.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3a2.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+ride&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
   },
   {
     "word": "rollercoaster",
@@ -715,6 +2455,35 @@
     "match_score": 4.22
   },
   {
+    "word": "young",
+    "filename": "spotlight4_young.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f476.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries",
+    "search_error": ""
+  },
+  {
+    "word": "rest",
+    "filename": "spotlight4_rest.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f6cc.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries"
+  },
+  {
+    "word": "sandy",
+    "filename": "spotlight4_sandy.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3d6.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Cultural Sections on English - speaking Countries",
+    "search_error": ""
+  },
+  {
     "word": "bark",
     "filename": "spotlight4_bark.jpg",
     "method": "wikimedia_commons_photo",
@@ -726,6 +2495,26 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
     "query": "bark",
     "match_score": 3.87
+  },
+  {
+    "word": "busy",
+    "filename": "spotlight4_busy.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3c3.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Arthur & Rascal",
+    "search_error": ""
+  },
+  {
+    "word": "celebrate",
+    "filename": "spotlight4_celebrate.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f389.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Arthur & Rascal",
+    "search_error": ""
   },
   {
     "word": "fast food",
@@ -741,6 +2530,35 @@
     "match_score": 4.1
   },
   {
+    "word": "hate",
+    "filename": "spotlight4_hate.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f494.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Arthur & Rascal",
+    "search_error": ""
+  },
+  {
+    "word": "hungry",
+    "filename": "spotlight4_hungry.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f924.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Arthur & Rascal",
+    "search_error": ""
+  },
+  {
+    "word": "kitten",
+    "filename": "spotlight4_kitten.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f408.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Arthur & Rascal"
+  },
+  {
     "word": "programme",
     "filename": "spotlight4_programme.jpg",
     "method": "wikimedia_commons_photo",
@@ -752,6 +2570,263 @@
     "license_url": "",
     "query": "programme",
     "match_score": 3.75
+  },
+  {
+    "word": "scary film",
+    "filename": "spotlight4_scary_film.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f47b.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Arthur & Rascal"
+  },
+  {
+    "word": "resolution",
+    "filename": "spotlight4_resolution.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4dd.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Special Days!",
+    "search_error": ""
+  },
+  {
+    "word": "April Fool`s Day",
+    "filename": "spotlight4_april_fool_s_day.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f921.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Special Days!"
+  },
+  {
+    "word": "throw",
+    "filename": "spotlight4_throw.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3af.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Special Days!"
+  },
+  {
+    "word": "church",
+    "filename": "spotlight4_church.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/26ea.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+church+building&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "millionaire",
+    "filename": "spotlight4_millionaire.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4b0.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+millionaire&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "monument",
+    "filename": "spotlight4_monument.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f5fd.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+monument&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "sight",
+    "filename": "spotlight4_sight.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f441.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+landmark+tourist+attraction&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "astronaut",
+    "filename": "spotlight4_astronaut.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f9d1-200d-1f680.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+astronaut&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "scientist",
+    "filename": "spotlight4_scientist.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f9d1-200d-2695-fe0f.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+scientist&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "spaceship",
+    "filename": "spotlight4_spaceship.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f680.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+spaceship&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "cheap",
+    "filename": "spotlight4_cheap.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4b0.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": ""
+  },
+  {
+    "word": "hiking",
+    "filename": "spotlight4_hiking.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f6b6.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+hiking&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "last a long time",
+    "filename": "spotlight4_last_a_long_time.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/231b.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": ""
+  },
+  {
+    "word": "oval",
+    "filename": "spotlight4_oval.jpg",
+    "method": "local_pictogram",
+    "url": "",
+    "license": "Locally generated",
+    "license_url": "",
+    "unit": "Spotlight on Russia",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+oval&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "adopt",
+    "filename": "spotlight4_adopt.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f46a.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": ""
+  },
+  {
+    "word": "bison",
+    "filename": "spotlight4_bison.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f9a3.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+bison&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "donate",
+    "filename": "spotlight4_donate.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4b8.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": ""
+  },
+  {
+    "word": "national park",
+    "filename": "spotlight4_national_park.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3de.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+national+park&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "raise",
+    "filename": "spotlight4_raise.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4c8.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": ""
+  },
+  {
+    "word": "reserve",
+    "filename": "spotlight4_reserve.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3de.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+nature+reserve+landscape&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "save",
+    "filename": "spotlight4_save.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4be.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": ""
+  },
+  {
+    "word": "carnival",
+    "filename": "spotlight4_carnival.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3aa.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+carnival&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "competition",
+    "filename": "spotlight4_competition.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3c6.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": ""
+  },
+  {
+    "word": "decoration",
+    "filename": "spotlight4_decoration.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f388.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+decoration&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "fireworks",
+    "filename": "spotlight4_fireworks.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f386.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+fireworks&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
   },
   {
     "word": "parade",
@@ -780,6 +2855,16 @@
     "match_score": 4.1
   },
   {
+    "word": "character",
+    "filename": "spotlight4_character.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4da.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": ""
+  },
+  {
     "word": "geese",
     "filename": "spotlight4_geese.jpg",
     "method": "wikimedia_commons_photo",
@@ -804,6 +2889,15 @@
     "license_url": "",
     "query": "thief",
     "match_score": 3.75
+  },
+  {
+    "word": "wolf",
+    "filename": "spotlight4_wolf.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f43a.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia"
   },
   {
     "word": "diploma",
@@ -832,6 +2926,26 @@
     "match_score": 3.87
   },
   {
+    "word": "performance",
+    "filename": "spotlight4_performance.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3ad.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": ""
+  },
+  {
+    "word": "travel",
+    "filename": "spotlight4_travel.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f30d.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Spotlight on Russia",
+    "search_error": ""
+  },
+  {
     "word": "diary",
     "filename": "spotlight4_diary.jpg",
     "method": "wikimedia_commons_photo",
@@ -843,6 +2957,253 @@
     "license_url": "",
     "query": "diary",
     "match_score": 3.87
+  },
+  {
+    "word": "April",
+    "filename": "spotlight4_april.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4c5.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Months"
+  },
+  {
+    "word": "August",
+    "filename": "spotlight4_august.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4c5.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Months"
+  },
+  {
+    "word": "December",
+    "filename": "spotlight4_december.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4c5.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Months",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+December&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "February",
+    "filename": "spotlight4_february.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4c5.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Months",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+February&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "January",
+    "filename": "spotlight4_january.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4c5.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Months",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+January&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "July",
+    "filename": "spotlight4_july.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4c5.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Months",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+July&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "June",
+    "filename": "spotlight4_june.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4c5.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Months",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+June&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "March",
+    "filename": "spotlight4_march.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4c5.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Months"
+  },
+  {
+    "word": "May",
+    "filename": "spotlight4_may.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4c5.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Months",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+May&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "November",
+    "filename": "spotlight4_november.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4c5.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Months",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+November&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "October",
+    "filename": "spotlight4_october.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4c5.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Months",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+October&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "September",
+    "filename": "spotlight4_september.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f4c5.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Months",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+September&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "eighty",
+    "filename": "spotlight4_eighty.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f522.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Numbers",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+eighty&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "first",
+    "filename": "spotlight4_first.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f947.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Numbers",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+first+place+medal&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "hundred",
+    "filename": "spotlight4_hundred.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f522.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Numbers",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+hundred&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "ninety",
+    "filename": "spotlight4_ninety.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f522.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Numbers",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+ninety&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "second",
+    "filename": "spotlight4_second.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f948.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Numbers",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+second+place+medal&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "seventy",
+    "filename": "spotlight4_seventy.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f522.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Numbers",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+seventy&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "sixty",
+    "filename": "spotlight4_sixty.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f522.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Numbers",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+sixty&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "third",
+    "filename": "spotlight4_third.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f949.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Numbers",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+third+place+medal&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "athens",
+    "filename": "spotlight4_athens.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3db.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+athens&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "Australia",
+    "filename": "spotlight4_australia.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f1e6-1f1fa.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities",
+    "search_error": ""
+  },
+  {
+    "word": "canada",
+    "filename": "spotlight4_canada.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f1e8-1f1e6.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities",
+    "search_error": ""
+  },
+  {
+    "word": "china",
+    "filename": "spotlight4_china.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f1e8-1f1f3.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities",
+    "search_error": ""
+  },
+  {
+    "word": "england",
+    "filename": "spotlight4_england.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3f4-e0067-e0062-e0065-e006e-e0067-e007f.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities",
+    "search_error": ""
   },
   {
     "word": "florida",
@@ -858,6 +3219,86 @@
     "match_score": 3.87
   },
   {
+    "word": "france",
+    "filename": "spotlight4_france.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f1eb-1f1f7.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities",
+    "search_error": ""
+  },
+  {
+    "word": "germany",
+    "filename": "spotlight4_germany.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f1e9-1f1ea.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities",
+    "search_error": ""
+  },
+  {
+    "word": "greece",
+    "filename": "spotlight4_greece.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f1ec-1f1f7.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities",
+    "search_error": ""
+  },
+  {
+    "word": "ireland",
+    "filename": "spotlight4_ireland.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f1ee-1f1ea.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities",
+    "search_error": ""
+  },
+  {
+    "word": "Italian",
+    "filename": "spotlight4_italian.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f1ee-1f1f9.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities",
+    "search_error": ""
+  },
+  {
+    "word": "italy",
+    "filename": "spotlight4_italy.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f1ee-1f1f9.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities",
+    "search_error": ""
+  },
+  {
+    "word": "japan",
+    "filename": "spotlight4_japan.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f1ef-1f1f5.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities",
+    "search_error": ""
+  },
+  {
+    "word": "Japanese",
+    "filename": "spotlight4_japanese.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f1ef-1f1f5.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities",
+    "search_error": ""
+  },
+  {
     "word": "london",
     "filename": "spotlight4_london.jpg",
     "method": "wikimedia_commons_photo",
@@ -871,6 +3312,73 @@
     "match_score": 3.87
   },
   {
+    "word": "madrid",
+    "filename": "spotlight4_madrid.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3d9.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities"
+  },
+  {
+    "word": "mexico",
+    "filename": "spotlight4_mexico.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f1f2-1f1fd.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities",
+    "search_error": ""
+  },
+  {
+    "word": "moscow",
+    "filename": "spotlight4_moscow.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3f0.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities"
+  },
+  {
+    "word": "New Zealand",
+    "filename": "spotlight4_new_zealand.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f1f3-1f1ff.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities",
+    "search_error": ""
+  },
+  {
+    "word": "Paris",
+    "filename": "spotlight4_paris.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f5fc.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities"
+  },
+  {
+    "word": "poland",
+    "filename": "spotlight4_poland.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f1f5-1f1f1.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities",
+    "search_error": ""
+  },
+  {
+    "word": "portugal",
+    "filename": "spotlight4_portugal.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f1f5-1f1f9.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities",
+    "search_error": ""
+  },
+  {
     "word": "rome",
     "filename": "spotlight4_rome.jpg",
     "method": "wikimedia_commons_photo",
@@ -882,5 +3390,131 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
     "query": "rome",
     "match_score": 3.87
+  },
+  {
+    "word": "russia",
+    "filename": "spotlight4_russia.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f1f7-1f1fa.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities",
+    "search_error": ""
+  },
+  {
+    "word": "Russian",
+    "filename": "spotlight4_russian.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f1f7-1f1fa.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities",
+    "search_error": ""
+  },
+  {
+    "word": "scotland",
+    "filename": "spotlight4_scotland.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f3f4-e0067-e0062-e0073-e0063-e0074-e007f.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities",
+    "search_error": ""
+  },
+  {
+    "word": "spain",
+    "filename": "spotlight4_spain.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f1ea-1f1f8.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities",
+    "search_error": ""
+  },
+  {
+    "word": "turkey",
+    "filename": "spotlight4_turkey.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f1f9-1f1f7.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Geographical Names and Nationalities",
+    "search_error": ""
+  },
+  {
+    "word": "Bon voyage!",
+    "filename": "spotlight4_bon_voyage.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f6eb.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Useful English"
+  },
+  {
+    "word": "Congratulations!",
+    "filename": "spotlight4_congratulations.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f389.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Useful English"
+  },
+  {
+    "word": "Excuse me, where`s... ?",
+    "filename": "spotlight4_excuse_me_where_s.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f5fa.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Useful English"
+  },
+  {
+    "word": "Happy New Year!",
+    "filename": "spotlight4_happy_new_year.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f386.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Useful English"
+  },
+  {
+    "word": "Nice to meet you",
+    "filename": "spotlight4_nice_to_meet_you.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f91d.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Useful English",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+Nice+to+meet+you&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "See you later",
+    "filename": "spotlight4_see_you_later.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f44b.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Useful English",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+See+you+later&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "Thank you",
+    "filename": "spotlight4_thank_you.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f64f.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Useful English",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+Thank+you&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
+  },
+  {
+    "word": "You`re welcome",
+    "filename": "spotlight4_you_re_welcome.jpg",
+    "method": "twemoji_pictogram",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f44c.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "Useful English",
+    "search_error": "Wikimedia search failed: 429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+You%60re+welcome&gsrnamespace=6&gsrlimit=30&prop=imageinfo%7Ccategories&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=720&cllimit=20"
   }
 ]
