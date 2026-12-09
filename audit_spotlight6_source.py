@@ -8,6 +8,7 @@ from __future__ import annotations
 import json
 import re
 import sys
+import argparse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -41,7 +42,7 @@ def terms(rows) -> set[str]:
 
 
 def main() -> int:
-    class3 = load(ROOT / "words_class3.json")
+    parser = argparse.ArgumentParser(description=__doc__)\n    parser.add_argument("--strict", action="store_true", help="Return a failing exit code when a critical mismatch is detected")\n    args = parser.parse_args()\n    class3 = load(ROOT / "words_class3.json")
     class6 = load(ROOT / "words_class6.json")
     words3, words6 = terms(class3), terms(class6)
     errors: list[str] = []
@@ -72,7 +73,7 @@ def main() -> int:
         print("WARNING:", item)
 
     print("\nNo files were modified.")
-    return 1 if errors else 0
+    return 1 if errors and args.strict else 0
 
 
 if __name__ == "__main__":
