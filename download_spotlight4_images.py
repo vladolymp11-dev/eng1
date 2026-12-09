@@ -7,6 +7,8 @@ from pathlib import Path
 from urllib.parse import quote
 
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 from PIL import Image, ImageDraw, ImageFont, UnidentifiedImageError
 
 from spotlight4_common import (
@@ -808,6 +810,20 @@ def main() -> None:
 
     session = requests.Session()
     session.headers.update({"User-Agent": USER_AGENT})
+    # Wikimedia may return HTTP 429 during large batches. Retry GET requests
+    # with exponential backoff and honor Retry-After instead of abandoning the
+    # rest of the class after the first rate-limit response.
+    retry = Retry(
+        total=5,
+        connect=3,
+        read=3,
+        status=5,
+        backoff_factor=2,
+        status_forcelist=(429, 500, 502, 503, 504),
+        allowed_methods=frozenset({"GET"}),
+        respect_retry_after_header=True,
+    )
+    session.mount("https://", HTTPAdapter(max_retries=retry))
     used_urls = {
         str(item["url"])
         for item in records.values()
