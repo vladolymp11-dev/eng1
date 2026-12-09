@@ -1,6 +1,8 @@
 name: Build isolated Spotlight 6 candidate media
 
 on:
+  push:
+    branches: [ "fix/spotlight6-source-grk-2" ]
   workflow_dispatch:
 
 permissions:
