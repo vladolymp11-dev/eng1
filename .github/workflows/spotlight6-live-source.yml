@@ -19,23 +19,21 @@ jobs:
           python-version: "3.12"
       - name: Install inspection dependencies
         run: python -m pip install requests beautifulsoup4
-      - name: Inspect programme response and vocabulary links
+      - name: Inspect vocabulary page table structure
         run: |
           python - <<'PY'
           import requests
           from bs4 import BeautifulSoup
-          url = "https://учитесь.рф/programma.php?grk=2"
-          response = requests.get(url, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
-          print("HTTP_STATUS:", response.status_code)
-          print("FINAL_URL:", response.url)
-          print("CONTENT_TYPE:", response.headers.get("content-type"))
-          response.encoding = "windows-1251"
-          soup = BeautifulSoup(response.text, "html.parser")
-          print("PAGE_TITLE:", soup.title.get_text(" ", strip=True) if soup.title else None)
-          print("PAGE_TEXT_START:", soup.get_text(" ", strip=True)[:2500])
-          links = [(a.get_text(" ", strip=True), a.get("href")) for a in soup.find_all("a", href=True)]
-          print("ANCHOR_COUNT:", len(links))
-          for item in links[:120]:
-              print("ANCHOR:", repr(item[0]), repr(item[1]))
-          print("SLOVA_LINKS:", [x for x in links if "slova" in x[1].lower()])
+          base = "https://xn--e1af2acdy3b.xn--p1ai/"
+          for pgk in (40, 41, 45, 50, 54, 9, 14, 19, 24, 29, 34):
+              r = requests.get(base + f"slova.php?pgk={pgk}", timeout=30, headers={"User-Agent": "Mozilla/5.0"})
+              r.encoding = "windows-1251"
+              soup = BeautifulSoup(r.text, "html.parser")
+              print("\\nPAGE", pgk, "STATUS", r.status_code, "TITLE", soup.title.get_text(" ", strip=True) if soup.title else None)
+              rows = soup.find_all("tr")
+              print("TR_COUNT", len(rows), "TD_LINE_COUNT", len(soup.select("td.line")))
+              for row in rows[:8]:
+                  cells = row.find_all("td")
+                  if cells:
+                      print("ROW", [(c.get("class"), c.get_text(" ", strip=True)) for c in cells])
           PY
