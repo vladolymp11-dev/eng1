@@ -11,7 +11,13 @@ BASE_URL = "https://учитесь.рф/"
 # Confirmed in the site's catalogue: grk=2 is Grade 6 Spotlight 6.
 PROGRAM_URL = urljoin(BASE_URL, "programma.php?grk=2")
 OUTPUT_FILE = Path(__file__).with_name("words_class6.json")
-EXPECTED_UNIT_MARKERS = ("who's who", "here we are", "getting around")
+# These are the actual section names on the Grade 6 programme page.
+EXPECTED_UNIT_MARKERS = (
+    "family members",
+    "happy times",
+    "road safety",
+    "holiday plans",
+)
 
 
 def clean_text(value: str) -> str:
