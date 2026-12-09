@@ -1,3 +1,4 @@
+import argparse
 import json
 import re
 from pathlib import Path
@@ -10,7 +11,7 @@ from bs4 import BeautifulSoup
 BASE_URL = "https://учитесь.рф/"
 # Confirmed in the site's catalogue: grk=2 is Grade 6 Spotlight 6.
 PROGRAM_URL = urljoin(BASE_URL, "programma.php?grk=2")
-OUTPUT_FILE = Path(__file__).with_name("words_class6.json")
+DEFAULT_OUTPUT = Path(__file__).with_name("words_class6_source_candidate.json")
 # These are the actual section names on the Grade 6 programme page.
 EXPECTED_UNIT_MARKERS = (
     "family members",
@@ -32,6 +33,15 @@ def get_soup(session: requests.Session, url: str) -> BeautifulSoup:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Scrape the Spotlight 6 source vocabulary.")
+    parser.add_argument(
+        "--output",
+        type=Path,
+        default=DEFAULT_OUTPUT,
+        help="Candidate JSON output path (never overwrites words_class6.json by default).",
+    )
+    args = parser.parse_args()
+
     with requests.Session() as session:
         session.headers.update(
             {"User-Agent": "Spotlight6AnkiVocabulary/1.0 (educational use)"}
@@ -80,11 +90,12 @@ def main() -> None:
 
     if not entries:
         raise RuntimeError(f"No vocabulary entries found at {PROGRAM_URL}")
-    OUTPUT_FILE.write_text(
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    args.output.write_text(
         json.dumps(entries, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
-    print(f"Saved {len(entries)} entries to {OUTPUT_FILE.name}")
+    print(f"Saved {len(entries)} entries to {args.output}")
 
 
 if __name__ == "__main__":
