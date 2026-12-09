@@ -53,6 +53,7 @@ jobs:
         env:
           SPOTLIGHT6_WORDS_FILE: /tmp/words_class6_source_candidate.json
           SPOTLIGHT6_MEDIA_ROOT: /tmp/spotlight6-candidate-media/class6
+          SPOTLIGHT_PHOTO_ONLY: "1"
         run: |
           mkdir -p "$SPOTLIGHT6_MEDIA_ROOT"
           python generate_spotlight6_audio.py
