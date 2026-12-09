@@ -1,4 +1,4 @@
-name: Verify live Spotlight 6 source
+name: Inspect live Spotlight 6 programme HTML
 
 on:
   push:
@@ -9,34 +9,33 @@ permissions:
   contents: read
 
 jobs:
-  live-source:
+  inspect-source:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install scraper dependencies
+      - name: Install inspection dependencies
         run: python -m pip install requests beautifulsoup4
-      - name: Fetch and inspect live Grade 6 vocabulary without changing repository data
-        shell: bash
+      - name: Inspect programme response and vocabulary links
         run: |
-          set +e
-          python scrape_spotlight6_words.py
-          scrape_status=$?
-          if [ "$scrape_status" -eq 0 ]; then
-            python - <<'PY'
-          import json
-          from collections import Counter
-          from pathlib import Path
-          entries = json.loads(Path("words_class6.json").read_text(encoding="utf-8"))
-          print(f"TOTAL_ENTRIES={len(entries)}")
-          print("UNIT_COUNTS=" + json.dumps(Counter(item["unit"] for item in entries), ensure_ascii=False))
-          print("SAMPLE_ENTRIES=" + json.dumps(entries[:12], ensure_ascii=False))
+          python - <<'PY'
+          import requests
+          from bs4 import BeautifulSoup
+          url = "https://учитесь.рф/programma.php?grk=2"
+          response = requests.get(url, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
+          print("HTTP_STATUS:", response.status_code)
+          print("FINAL_URL:", response.url)
+          print("CONTENT_TYPE:", response.headers.get("content-type"))
+          response.encoding = "windows-1251"
+          soup = BeautifulSoup(response.text, "html.parser")
+          print("PAGE_TITLE:", soup.title.get_text(" ", strip=True) if soup.title else None)
+          print("PAGE_TEXT_START:", soup.get_text(" ", strip=True)[:2500])
+          links = [(a.get_text(" ", strip=True), a.get("href")) for a in soup.find_all("a", href=True)]
+          print("ANCHOR_COUNT:", len(links))
+          for item in links[:120]:
+              print("ANCHOR:", repr(item[0]), repr(item[1]))
+          print("SLOVA_LINKS:", [x for x in links if "slova" in x[1].lower()])
           PY
-          fi
-          git checkout -- words_class6.json
-          exit "$scrape_status"
