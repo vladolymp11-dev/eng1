@@ -58,3 +58,12 @@ Generated `.apkg` packages and Python caches are not stored in the source tree.
 
 
 Photo refresh and deck build workflows are maintained on the `feature/real-photo-cards` branch until the complete photo review is approved.
+
+
+## Current card-quality audit
+
+The existing image folders are not yet photo-complete. A repository audit found extensive pictogram fallbacks and missing local image files, especially in classes 5, 7, and 8. Class 6's vocabulary JSON is also an exact duplicate of class 3 and must be reconstructed from the class 6 source before release.
+
+See [CARD_PHOTO_AUDIT.md](CARD_PHOTO_AUDIT.md) for measured counts and the repair plan. Run `python audit_card_quality.py` to check vocabulary-to-attribution coverage and missing files; use `--strict-photo` to require photo-only records. A metadata label alone does not establish that a photograph matches the intended word: candidates still require visual review.
+
+Repairs are being prepared on `work/card-photo-quality`. The `main` branch remains unchanged while the source vocabulary and photographs are audited.

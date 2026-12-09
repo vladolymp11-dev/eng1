@@ -8,8 +8,9 @@ from bs4 import BeautifulSoup
 
 
 BASE_URL = "https://учитесь.рф/"
-PROGRAM_URL = urljoin(BASE_URL, "programma.php?grk=8")
+PROGRAM_URL = urljoin(BASE_URL, "programma.php?grk=16")
 OUTPUT_FILE = Path(__file__).with_name("words_class6.json")
+EXPECTED_UNIT_MARKERS = ("who's who", "here we are", "getting around")
 
 
 def clean_text(value: str) -> str:
@@ -36,6 +37,16 @@ def main() -> None:
         ]
         if not units:
             raise RuntimeError(f"No unit links found at {PROGRAM_URL}")
+
+        # Guard against the old copy/paste bug: class 6 previously pointed at
+        # the same grk=8 source as class 3 and silently generated duplicate data.
+        unit_titles = " | ".join(name.casefold() for name, _ in units)
+        missing_markers = [marker for marker in EXPECTED_UNIT_MARKERS if marker not in unit_titles]
+        if missing_markers:
+            raise RuntimeError(
+                f"{PROGRAM_URL} does not look like Spotlight 6; "
+                f"missing expected module titles: {missing_markers}"
+            )
 
         entries = []
         for unit_index, (unit_name, unit_url) in enumerate(units, start=1):
