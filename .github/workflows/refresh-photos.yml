@@ -12,8 +12,10 @@ on:
 permissions:
   contents: write
 
+# Serialize all classes, not just runs for the same class. Each run commits to
+# main, so per-class concurrency groups allow conflicting simultaneous pushes.
 concurrency:
-  group: photo-refresh-${{ inputs.school_class }}
+  group: photo-refresh
   cancel-in-progress: false
 
 jobs:
@@ -46,6 +48,8 @@ jobs:
             echo "No media changes to commit."
           else
             git commit -m "Refresh class ${{ inputs.school_class }} vocabulary photos"
+            # Rebase onto the latest branch tip before pushing the generated media.
+            git pull --rebase origin "${GITHUB_REF_NAME}"
             git push
           fi
       - name: Upload photo review queue
